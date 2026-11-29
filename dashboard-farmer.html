@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farmer Dashboard | Smart Agriculture</title>
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="stylesheet" href="css/farmer.css?v=25">
+  <link rel="stylesheet" href="css/weather.css?v=5">
+  <link rel="stylesheet" href="css/features.css?v=5">
+  <link rel="stylesheet" href="css/cookie-consent.css?v=1">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script>
+    // Fast client-side guard: enforce farmer session before rendering page
+    (function () {
+      try {
+        var t = sessionStorage.getItem("sa_token") || localStorage.getItem("sa_token_farmer");
+        var u = JSON.parse(sessionStorage.getItem("sa_user") || localStorage.getItem("sa_user_farmer") || "null");
+        if (!t || !u) { window.location.replace("farmer-login"); return; }
+        if (u.role === "officer") { window.location.replace("dashboard-officer.html"); return; }
+        if (u.role === "admin") { window.location.replace("dashboard-admin.html"); return; }
+        if (u.role !== "farmer") { window.location.replace("farmer-login"); return; }
+      } catch (e) { window.location.replace("farmer-login"); }
+    })();
+    // Failsafe: the loading gate must never remain stuck on screen
+    window.setTimeout(function () {
+      var g = document.getElementById("authGate");
+      if (g && !g.classList.contains("hidden")) {
+        var m = document.getElementById("gateMsg");
+        if (m) { m.textContent = "Taking too long. Redirecting to login..."; }
+        window.location.replace("farmer-login");
+      }
+    }, 12000);
+  </script>
+</head>
+<body class="fd-body">
+
+  <!-- Clean loading state: disappears automatically after backend verification -->
+  <div class="fd-gate" id="authGate">
+    <div class="g-logo"><i class="fa-solid fa-seedling"></i></div>
+    <p class="g-title">Smart Agriculture</p>
+    <div class="spinner"></div>
+    <p class="g-sub" id="gateMsg">Verifying your session...</p>
+  </div>
+
+  <!-- ================= SIDEBAR ================= -->
+  <div class="fd-overlay" id="fdOverlay"></div>
+  <aside class="fd-sidebar" id="fdSidebar">
+    <div class="fd-brand">
+      <div class="blogo"><i class="fa-solid fa-leaf"></i></div>
+      <div class="btext">
+        <span class="btitle">Mojara</span>
+        <span class="bsub">Smart Agriculture</span>
+      </div>
+    </div>
+    <div class="fd-scroll">
+      <div class="fd-group">Overview</div>
+      <nav id="navOverview"></nav>
+      <div class="fd-group">Farm Services</div>
+      <nav id="navServices"></nav>
+      <div class="fd-group">Information</div>
+      <nav id="navInfo"></nav>
+    </div>
+    <div class="fd-userbox">
+      <div class="u">
+        <div class="av" id="sideAv">F</div>
+        <div>
+          <div class="nm" id="sideName">Farmer</div>
+          <div class="rl">Verified Farmer</div>
+        </div>
+      </div>
+      <button class="fd-logout" onclick="logout()"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+    </div>
+  </aside>
+
+  <!-- ================= TOP HEADER ================= -->
+  <header class="fd-header">
+    <div class="fd-head-left-content">
+      <div style="display:flex;align-items:center;gap:12px">
+        <button class="fd-burger" id="fdBurger" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+        <div>
+          <h1 class="fd-greet-title"><span id="greetWord">Good morning</span>, <span id="headFarmerName">Farmer</span> 👋</h1>
+          <p class="fd-greet-sub">Your farm, Our Support</p>
+        </div>
+      </div>
+      <div class="fd-meta-chips">
+        <span class="fd-meta-chip"><i class="fa-solid fa-location-dot"></i> <span id="headLocation">Toraswath, Karnataka</span></span>
+        <span class="fd-meta-chip"><i class="fa-regular fa-calendar"></i> <span id="headDateText">Monday, 20 Oct 2026</span></span>
+      </div>
+    </div>
+    <!-- Hidden compatibility elements for existing JS references -->
+    <span id="headName" style="display:none">Farmer</span>
+    <span id="headDate" style="display:none"></span>
+    <div class="fd-head-right">
+      <button class="fd-bell" id="fdBell" title="Notifications">
+        <i class="fa-regular fa-bell"></i>
+        <span class="badge" id="bellDot" style="display:none">0</span>
+      </button>
+      <div class="fd-account-dropdown-wrap">
+        <button type="button" class="fd-account-btn" id="fdAccountBtn" onclick="window.toggleFarmerAccountMenu(event)">
+          <span class="fd-acc-av"><i class="fa-solid fa-user"></i></span>
+          <span class="fd-acc-name" id="headAccName">Farmer</span>
+          <i class="fa-solid fa-chevron-down fd-acc-arr"></i>
+        </button>
+        <div class="fd-acc-menu" id="fdAccMenu" style="display:none">
+          <div class="fd-acc-info">
+            <b id="menuFarmerName">Farmer</b>
+            <small id="menuFarmerPhone">Verified Account</small>
+          </div>
+          <a href="#advisory" onclick="window.toggleFarmerAccountMenu()"><i class="fa-solid fa-clipboard-check"></i> Personal Advisory</a>
+          <a href="#home" onclick="window.farmScrollToSection('farmCalendarSection');window.toggleFarmerAccountMenu()"><i class="fa-solid fa-calendar-days"></i> Farming Calendar</a>
+          <a href="#marketplace" onclick="window.toggleFarmerAccountMenu()"><i class="fa-solid fa-bag-shopping"></i> My Orders</a>
+          <div class="fd-acc-divider"></div>
+          <button type="button" class="fd-acc-logout" onclick="logout()"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= MAIN ================= -->
+  <main class="fd-main">
+    <div id="fdError"></div>
+    <div id="pages">
+      <div class="fd-skel stat"></div>
+      <div class="fd-skel card"></div>
+      <div class="fd-skel line" style="width:60%"></div>
+    </div>
+  </main>
+
+  <div class="fd-toast" id="toast"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/api.js?v=6"></script>
+  <script src="js/places-search.js?v=1"></script>
+  <script src="js/weather.js?v=5"></script>
+  <script src="js/advisory-farmer.js?v=3"></script>
+  <script src="js/features-farmer.js?v=15"></script>
+  <script src="js/community-farmer.js?v=4"></script>
+  <script src="js/dashboard-farmer.js?v=24"></script>
+  <script src="js/disease.js?v=5"></script>
+  <script src="js/mandi.js?v=23"></script>
+  <script src="js/schemes.js?v=21"></script>
+  <script src="js/cookie-consent.js?v=1"></script>
+  <script src="js/tilt-effects.js?v=1"></script>
+  <script src="js/page-transitions.js?v=1"></script>
+
+  <!-- Floating WhatsApp Support Button -->
+  <a href="https://wa.me/919380448143?text=Hello%20Smart%20Agriculture%20Support%2C%20I%20need%20assistance."
+     class="whatsapp-float" onclick="window.open('https://wa.me/919380448143?text=' + encodeURIComponent('Hello Smart Agriculture Support, I need assistance.'), '_blank'); return false;"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Contact Smart Agriculture Support on WhatsApp"
+     title="Chat with Agri Support on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="whatsapp-float-text">Need Help? Chat with Us</span>
+  </a>
+</body>
+</html>

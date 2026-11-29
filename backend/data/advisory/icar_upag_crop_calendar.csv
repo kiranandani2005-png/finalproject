@@ -1,0 +1,11 @@
+crop_key,crop_name,state,agro_climatic_zone,season,sowing_start,sowing_end,harvest_start,harvest_end,growth_duration_days,source,publication_year
+paddy,Paddy / Rice,Karnataka,Southern Transition Zone / Coastal Zone / Cauvery Basin,Kharif,06-01,07-25,10-25,12-15,135,"ICAR-NRRI & Directorate of Agriculture, GoK (UPAg Portal)",2024
+turmeric,Turmeric,Karnataka,Southern Dry Zone / Northern Transition Zone,Early Kharif,05-15,06-30,01-15,03-15,240,ICAR-IISR Calicut & UAS Dharwad Package of Practices,2024
+cotton,Cotton,Karnataka,"Northern Dry Zone (Belagavi, Raichur, Dharwad)",Kharif,05-20,06-30,11-01,01-31,180,ICAR-CICR Nagpur & UAS Raichur,2024
+maize,Maize,Karnataka,"Central Dry Zone (Davanagere, Haveri, Shivamogga)",Kharif,06-10,07-15,09-25,10-31,115,ICAR-IIMR Ludhiana & UAS Bangalore,2024
+sugarcane,Sugarcane,Karnataka,"Northern Dry Zone (Belagavi, Bagalkote, Mandya)",Eksali / Adsali,01-15,03-15,12-01,03-31,360,ICAR-SBI Coimbatore & S. Nijalingappa Sugar Institute Belagavi,2024
+tomato,Tomato,Karnataka,"Eastern Dry Zone (Kolar, Chikkaballapura, Bengaluru Rural)",Kharif / Rabi,06-15,08-15,09-15,11-30,125,ICAR-IIHR Hessaraghatta Bengaluru,2024
+wheat,Wheat,Karnataka & North India,Northern Dry Zone (Black Soils of North Karnataka) / Indo-Gangetic Plains,Rabi,10-25,11-25,02-20,03-31,120,ICAR-IIWBR Karnal & UAS Dharwad,2024
+chickpea,Bengal Gram / Chickpea,Karnataka,"Northern Dry Zone (Kalaburagi, Vijayapura, Bagalkote)",Rabi,10-01,11-15,01-15,02-28,105,ICAR-IIPR Kanpur & UAS Raichur Pulses Centre,2024
+ragi,Finger Millet (Ragi),Karnataka,"Southern Dry Zone (Tumakuru, Mandya, Hassan, Mysuru)",Kharif,07-01,08-15,10-25,12-10,110,AICRP on Small Millets & UAS Bangalore,2024
+onion,Onion,Karnataka,"Central & Northern Dry Zones (Chitradurga, Gadag, Dharwad)",Kharif / Rabi,06-15,07-31,09-20,11-15,120,ICAR-DOGR Pune & Department of Horticulture GoK,2024

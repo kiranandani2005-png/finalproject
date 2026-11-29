@@ -1,0 +1,21 @@
+crop_key,crop_name,scientific_name,kc_ini,kc_mid,kc_end,stage_init_pct,stage_dev_pct,stage_mid_pct,stage_late_pct,duration_min_days,duration_max_days,root_depth_min_m,root_depth_max_m,depletion_fraction_p,yield_response_ky,water_sensitivity,source
+paddy,Paddy / Rice,Oryza sativa,1.05,1.2,0.9,15,25,35,25,110,150,0.5,1.0,0.2,1.1,Very High,FAO-56 Table 12 & ICAR-NRRI Cuttack
+wheat,Wheat,Triticum aestivum,0.4,1.15,0.35,15,25,35,25,100,140,1.0,1.5,0.55,1.15,High at CRI & Flowering,FAO-56 Table 12 & ICAR-IIWBR Karnal
+maize,Maize (Corn),Zea mays,0.3,1.2,0.5,18,30,34,18,90,130,1.0,1.7,0.55,1.25,Critical at Silking / Tasseling,FAO-56 Table 12 & ICAR-IIMR Ludhiana
+cotton,Cotton,Gossypium hirsutum,0.35,1.18,0.65,16,28,36,20,150,210,1.0,1.7,0.65,0.85,Moderate; avoid excess at boll bursting,FAO-56 Table 12 & ICAR-CICR Nagpur
+sugarcane,Sugarcane,Saccharum officinarum,0.4,1.25,0.75,12,22,46,20,300,365,1.2,2.0,0.65,1.2,Very High during Grand Growth,FAO-56 Table 12 & ICAR-SBI Coimbatore
+tomato,Tomato,Solanum lycopersicum,0.6,1.15,0.8,20,27,33,20,100,150,0.7,1.5,0.4,1.05,High; uniform moisture prevents cracking,FAO-56 Table 12 & ICAR-IIHR Bengaluru
+groundnut,Groundnut (Peanut),Arachis hypogaea,0.4,1.15,0.6,18,27,35,20,95,140,0.5,1.0,0.5,0.7,Moderate; critical at pegging and pod fill,FAO-56 Table 12 & ICAR-DGR Junagadh
+turmeric,Turmeric,Curcuma longa,0.5,1.15,0.7,15,30,40,15,210,270,0.4,0.8,0.35,0.95,High at rhizome initiation & bulking,ICAR-IISR Calicut & UAS Dharwad Package of Practices
+ginger,Ginger,Zingiber officinale,0.5,1.15,0.7,18,28,38,16,210,250,0.3,0.6,0.35,1.0,High; cannot tolerate water stagnation,ICAR-IISR Calicut Package of Practices
+onion,Onion,Allium cepa,0.7,1.05,0.75,15,25,40,20,90,140,0.3,0.6,0.3,1.1,High; shallow roots require frequent light irrigation,FAO-56 Table 12 & ICAR-DOGR Pune
+potato,Potato,Solanum tuberosum,0.5,1.15,0.75,20,26,36,18,90,120,0.4,0.8,0.35,1.1,High during stolonization & tuber bulking,FAO-56 Table 12 & ICAR-CPRI Shimla
+chilli,Chilli / Pepper,Capsicum annuum,0.6,1.15,0.85,20,28,36,16,120,180,0.5,1.0,0.4,1.1,Moderate; avoid flower shedding moisture stress,FAO-56 Table 12 & ICAR-IIHR Bengaluru
+ragi,Finger Millet (Ragi),Eleusine coracana,0.3,1.0,0.55,16,28,36,20,90,125,0.6,1.2,0.6,0.7,Low; drought-tolerant; critical at grain fill,ICAR-AICRP on Small Millets Bengaluru
+jowar,Sorghum (Jowar),Sorghum bicolor,0.3,1.05,0.55,17,29,36,18,100,130,1.0,2.0,0.6,0.9,Low to Moderate; critical at flowering,FAO-56 Table 12 & ICAR-IIMR Hyderabad
+chickpea,Chickpea (Gram / Chana),Cicer arietinum,0.4,1.0,0.35,18,28,36,18,90,120,0.6,1.2,0.55,0.75,Low; sensitive to waterlogging,FAO-56 Table 12 & ICAR-IIPR Kanpur
+soybean,Soybean,Glycine max,0.4,1.15,0.5,16,26,38,20,90,115,0.6,1.3,0.5,0.85,Moderate; critical at pod initiation & filling,FAO-56 Table 12 & ICAR-IISR Indore
+sunflower,Sunflower,Helianthus annuus,0.35,1.15,0.35,19,27,36,18,85,115,0.8,1.5,0.45,0.95,Moderate; critical at buttoning and seed setting,FAO-56 Table 12 & ICAR-IIOR Hyderabad
+banana,Banana,Musa acuminata,0.7,1.1,1.0,25,25,35,15,300,365,0.5,0.9,0.35,1.2,Very High; high constant transpiration,FAO-56 Table 12 & ICAR-NRCB Tiruchirappalli
+pomegranate,Pomegranate,Punica granatum,0.45,0.85,0.6,20,30,35,15,150,180,0.8,1.6,0.5,0.85,Regulated deficit irrigation; avoid fruit splitting,FAO-56 & ICAR-NRCP Solapur
+mango,Mango,Mangifera indica,0.6,0.8,0.7,20,30,35,15,120,150,1.2,2.5,0.5,0.8,Withhold water 2 months prior to flowering to induce flower buds,FAO-56 & ICAR-CISH Lucknow

@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redirecting to Farmer Portal | Smart Agriculture</title>
+  <meta http-equiv="refresh" content="0; url=/farmer-login">
+  <script>window.location.replace("/farmer-login");</script>
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+  <link rel="canonical" href="/">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="/">
+  <meta property="og:title" content="Smart Agriculture Platform | AI Farming & Direct Marketplace">
+  <meta property="og:description" content="Empowering farmers and agriculture officers with real-time agronomic intelligence, AI crop disease detection, and fair-trade farmgate commerce.">
+  <meta property="og:image" content="/images/og-preview.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Smart Agriculture Platform | AI Farming & Direct Marketplace">
+  <meta name="twitter:description" content="Empowering farmers and agriculture officers with real-time agronomic intelligence, AI crop disease detection, and fair-trade farmgate commerce.">
+  <meta name="twitter:image" content="/images/og-preview.png">
+
+  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="stylesheet" href="css/cookie-consent.css?v=1">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="landing-page-wrap">
+  <a href="#portalSelection" class="skip-to-content" style="position:absolute;top:-60px;left:20px;background:#2e7d32;color:#fff;padding:8px 16px;z-index:99999;transition:top 0.2s;" onfocus="this.style.top='10px'" onblur="this.style.top='-60px'">Skip to Portal Selection</a>
+
+  <!-- Floating Navigation -->
+  <header class="landing-nav" role="banner">
+    <a href="/" class="landing-brand" aria-label="Smart Agriculture Platform Home">
+      <div class="brand-icon-box">
+        <i class="fa-solid fa-leaf"></i>
+      </div>
+      <div class="landing-brand-text">
+        <h1>Smart Agriculture</h1>
+        <span>Government &amp; Farmer Network</span>
+      </div>
+    </a>
+
+    <nav class="landing-nav-actions" aria-label="Portal Navigation">
+      <a href="/farmer-login" class="nav-portal-btn btn-farmer" title="Open Farmer Portal">
+        <i class="fa-solid fa-tractor"></i> <span>Farmer Portal</span>
+      </a>
+      <a href="/officer-login" class="nav-portal-btn btn-officer" title="Open Officer Portal">
+        <i class="fa-solid fa-landmark"></i> <span>Officer Portal</span>
+      </a>
+      <a href="/admin-login" class="nav-portal-btn btn-admin" title="Open Admin Portal">
+        <i class="fa-solid fa-shield-halved"></i> <span>Admin Portal</span>
+      </a>
+      <a href="register.html" class="nav-portal-btn" style="background:#ffffff;color:#0f172a;" title="Create a new farmer account">
+        <i class="fa-solid fa-user-plus"></i> <span>Register</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- Full-Screen Cinematic Hero -->
+  <main>
+    <section class="hero-cinematic" id="heroSection">
+      <!-- 60FPS Ambient Particle Layer -->
+      <canvas id="ambientCanvas" aria-hidden="true"></canvas>
+
+      <!-- SVG Landscape & Atmosphere Layer -->
+      <div class="hero-backdrop-graphic" aria-hidden="true">
+        <svg viewBox="0 0 1440 800" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;object-fit:cover;opacity:0.45;">
+          <!-- Mountain Silhouettes -->
+          <path d="M-100 600 L250 380 L600 550 L950 320 L1300 500 L1600 360 L1600 800 L-100 800 Z" fill="#0d2b14" opacity="0.6"/>
+          <path d="M-100 660 L380 470 L780 620 L1150 430 L1550 580 L1600 800 L-100 800 Z" fill="#133d1c" opacity="0.7"/>
+          <!-- Rolling Field Terraces -->
+          <path d="M-100 720 Q350 630 800 710 T1600 690 L1600 800 L-100 800 Z" fill="#1b5e20" opacity="0.85"/>
+          <path d="M-100 760 Q400 700 900 770 T1600 740 L1600 800 L-100 800 Z" fill="#2e7d32" opacity="0.95"/>
+          <!-- Drone & Sensor Technology Graphic Elements -->
+          <circle cx="1120" cy="220" r="3" fill="#86efac" />
+          <circle cx="1120" cy="220" r="16" stroke="#86efac" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.75"/>
+          <line x1="1120" y1="220" x2="1120" y2="430" stroke="#86efac" stroke-width="1" stroke-dasharray="4 4" opacity="0.4"/>
+          <path d="M1105 430 L1135 430 L1120 450 Z" fill="#86efac" opacity="0.6"/>
+        </svg>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-pill-badge">
+          <span class="pulse-dot"></span>
+          <span>Next-Generation Agricultural Intelligence</span>
+        </div>
+
+        <h1 class="hero-title">
+          Cultivating Prosperity with <br>
+          <span class="title-accent">AI, Agronomy &amp; Fair Trade</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          A unified, cloud-native agricultural platform connecting Indian farmers with real-time AI disease diagnostics, precision crop recommendations, transparent APMC market prices, and direct farmgate trade.
+        </p>
+
+        <!-- Hero Actions Row -->
+        <div class="hero-actions-row">
+          <a href="#portalSelection" class="btn-hero-cta" aria-label="Enter Agricultural Portal">
+            <i class="fa-solid fa-seedling"></i>
+            <span>Enter Agricultural Portal</span>
+            <i class="fa-solid fa-arrow-down-long arr"></i>
+          </a>
+          <a href="/farmer-login" class="btn-hero-secondary" aria-label="Direct Farmer Login">
+            <i class="fa-solid fa-tractor"></i>
+            <span>Farmer Login</span>
+          </a>
+        </div>
+
+        <!-- 3-Portal 3D Gateway Cards -->
+        <div class="portal-gateway-grid" id="portalSelection" role="region" aria-label="Portal Selection">
+          
+          <!-- Farmer Card -->
+          <a href="/farmer-login" class="portal-3d-card farmer-card" data-tilt aria-label="Open Farmer Portal">
+            <div class="portal-card-icon">
+              <i class="fa-solid fa-tractor"></i>
+            </div>
+            <span class="portal-card-badge">Citizen Access</span>
+            <h3>Farmer Portal</h3>
+            <p>Access your farm advisory, real-time crop disease diagnosis, 7-day weather alerts, Mandi wholesale prices, and direct seed &amp; fertilizer marketplace.</p>
+            <div class="portal-card-btn">
+              <span>Enter Farmer Portal</span> <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </a>
+
+          <!-- Officer Card -->
+          <a href="/officer-login" class="portal-3d-card officer-card" data-tilt aria-label="Open Agricultural Officer Portal">
+            <div class="portal-card-icon">
+              <i class="fa-solid fa-landmark"></i>
+            </div>
+            <span class="portal-card-badge">State Department</span>
+            <h3>Officer Portal</h3>
+            <p>Authorized agricultural officers: verify farmer land records, review pest outbreaks, approve government subsidy schemes, and publish localized guidance.</p>
+            <div class="portal-card-btn">
+              <span>Enter Officer Portal</span> <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </a>
+
+          <!-- Admin Card -->
+          <a href="/admin-login" class="portal-3d-card admin-card" data-tilt aria-label="Open System Administrator Portal">
+            <div class="portal-card-icon">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <span class="portal-card-badge">System Governance</span>
+            <h3>Admin Portal</h3>
+            <p>Platform administrators: full RBAC user management, database transaction audits, statutory compliance registers, and system health metrics.</p>
+            <div class="portal-card-btn">
+              <span>Enter Admin Portal</span> <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </a>
+
+        </div>
+
+        <!-- Real-Time Stats Ticker Bar -->
+        <div class="stats-ticker-bar" role="region" aria-label="Platform Statistics">
+          <div class="ticker-item">
+            <div class="ticker-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+            <div class="ticker-text">
+              <strong>29 Districts</strong>
+              <span>Karnataka APMC Coverage</span>
+            </div>
+          </div>
+          <div class="ticker-item">
+            <div class="ticker-icon"><i class="fa-solid fa-handshake"></i></div>
+            <div class="ticker-text">
+              <strong>100% Direct</strong>
+              <span>Zero-Middleman Farmgate</span>
+            </div>
+          </div>
+          <div class="ticker-item">
+            <div class="ticker-icon"><i class="fa-solid fa-brain"></i></div>
+            <div class="ticker-text">
+              <strong>AI Diagnostic</strong>
+              <span>PlantVillage Trained Vision</span>
+            </div>
+          </div>
+          <div class="ticker-item">
+            <div class="ticker-icon"><i class="fa-solid fa-user-shield"></i></div>
+            <div class="ticker-text">
+              <strong>DPDP 2023</strong>
+              <span>Certified Data Privacy</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Agricultural Innovations Showcase -->
+    <section class="features-showcase-section" id="showcaseSection">
+      <div class="showcase-header">
+        <span class="badge-label">Integrated Agritech Ecosystem</span>
+        <h2>Designed to Empower Every Acre</h2>
+        <p>Combining traditional agronomy with modern artificial intelligence to maximize crop yield, minimize input costs, and protect farmer livelihood.</p>
+      </div>
+
+      <div class="showcase-grid">
+        <div class="showcase-card" data-tilt>
+          <div class="showcase-card-img">
+            <img src="images/feature-crop-match.jpg" alt="AI Crop Match in Field" loading="lazy">
+          </div>
+          <div class="showcase-card-body">
+            <div class="showcase-card-icon" style="color:#4ade80;"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+            <h4>AI Crop &amp; Soil Match</h4>
+            <p>Analyzes soil type, water supply, and agro-climatic zone to predict high-yield, resilient crop varieties for the current season.</p>
+          </div>
+        </div>
+
+        <div class="showcase-card" data-tilt>
+          <div class="showcase-card-img">
+            <img src="images/feature-disease-detect.jpg" alt="Real-Time Leaf Disease Scanner" loading="lazy">
+          </div>
+          <div class="showcase-card-body">
+            <div class="showcase-card-icon" style="color:#ef4444;"><i class="fa-solid fa-camera-retro"></i></div>
+            <h4>Real-Time Disease Scanner</h4>
+            <p>Photograph affected crop foliage directly from your smartphone for immediate neural-network diagnosis and recommended treatments.</p>
+          </div>
+        </div>
+
+        <div class="showcase-card" data-tilt>
+          <div class="showcase-card-img">
+            <img src="images/feature-mandi-market.jpg" alt="Live APMC Mandi Wholesale Market" loading="lazy">
+          </div>
+          <div class="showcase-card-body">
+            <div class="showcase-card-icon" style="color:#f59e0b;"><i class="fa-solid fa-chart-line"></i></div>
+            <h4>Live APMC Mandi Rates</h4>
+            <p>Live wholesale commodity prices updated daily across Belagavi, Mandya, Mysuru, Hubballi, and Karnataka agricultural markets.</p>
+          </div>
+        </div>
+
+        <div class="showcase-card" data-tilt>
+          <div class="showcase-card-img">
+            <img src="images/feature-weather-radar.jpg" alt="Micro-Climate Weather Radar" loading="lazy">
+          </div>
+          <div class="showcase-card-body">
+            <div class="showcase-card-icon" style="color:#38bdf8;"><i class="fa-solid fa-cloud-sun-rain"></i></div>
+            <h4>Micro-Climate Weather Radar</h4>
+            <p>High-resolution 7-day rainfall forecasts, temperature patterns, and satellite moisture indices designed specifically for farming operations.</p>
+          </div>
+        </div>
+
+        <div class="showcase-card" data-tilt>
+          <div class="showcase-card-img">
+            <img src="images/feature-direct-marketplace.jpg" alt="Direct Agri Marketplace Harvest" loading="lazy">
+          </div>
+          <div class="showcase-card-body">
+            <div class="showcase-card-icon" style="color:#22c55e;"><i class="fa-solid fa-store"></i></div>
+            <h4>Direct Agri Marketplace</h4>
+            <p>Order certified seeds, bio-fertilizers, and farm tools directly with secure online payments or Cash on Delivery (COD) right to your village.</p>
+          </div>
+        </div>
+
+        <div class="showcase-card" data-tilt>
+          <div class="showcase-card-img">
+            <img src="images/feature-community-forum.jpg" alt="Community Farmer Forum" loading="lazy">
+          </div>
+          <div class="showcase-card-body">
+            <div class="showcase-card-icon" style="color:#a855f7;"><i class="fa-solid fa-comments"></i></div>
+            <h4>Community Farmer Forum</h4>
+            <p>Collaborate with fellow progressive growers, discuss best practices, and receive verified answers from registered Agriculture Officers.</p>
+          </div>
+        </div>
+
+        <div class="showcase-card" data-tilt>
+          <div class="showcase-card-img">
+            <img src="images/feature-fertilizer-guide.jpg" alt="Fertilizer and Soil Nutrient Guide" loading="lazy">
+          </div>
+          <div class="showcase-card-body">
+            <div class="showcase-card-icon" style="color:#10b981;"><i class="fa-solid fa-flask"></i></div>
+            <h4>Fertilizer &amp; Nutrient Guide</h4>
+            <p>Scientific dosage calculations for N-P-K, micronutrients, and organic bio-fertilizers tailored to specific crop stages.</p>
+          </div>
+        </div>
+
+        <div class="showcase-card" data-tilt>
+          <div class="showcase-card-img">
+            <img src="images/feature-schemes.jpg" alt="Government Schemes and Subsidies" loading="lazy">
+          </div>
+          <div class="showcase-card-body">
+            <div class="showcase-card-icon" style="color:#eab308;"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+            <h4>Kisan Schemes &amp; Subsidies</h4>
+            <p>Direct verification and eligibility checks for central and Karnataka state agricultural subsidies, solar pumps, and drip irrigation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="landing-footer">
+    <div class="landing-footer-links">
+      <a href="/farmer-login">Farmer Portal</a>
+      <a href="/officer-login">Officer Portal</a>
+      <a href="/admin-login">Admin Portal</a>
+      <a href="register.html">Farmer Registration</a>
+      <a href="privacy-policy">Privacy Policy</a>
+      <a href="terms-conditions">Terms of Use</a>
+      <a href="refund-policy">Refund Policy</a>
+      <a href="cookie-policy">Cookie Policy</a>
+      <a href="contact-legal">Grievance Redressal</a>
+      <a href="javascript:void(0)" onclick="window.openCookieSettings()">Cookie Preferences</a>
+    </div>
+    <div>&copy; 2026 Smart Agriculture Platform. All rights reserved. Designed in compliance with DPDP Act 2023, IT Act 2000 &amp; Consumer Protection Act 2019.</div>
+  </footer>
+
+  <!-- Floating WhatsApp Support Button -->
+  <a href="https://wa.me/919380448143?text=Hello%20Smart%20Agriculture%20Support%2C%20I%20need%20assistance."
+     class="whatsapp-float" onclick="window.open('https://wa.me/919380448143?text=' + encodeURIComponent('Hello Smart Agriculture Support, I need assistance.'), '_blank'); return false;"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Contact Smart Agriculture Support on WhatsApp"
+     title="Chat with Agri Support on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="whatsapp-float-text">Need Help? Chat with Us</span>
+  </a>
+
+  <!-- Interactive Scripts -->
+  <script src="js/tilt-effects.js"></script>
+  <script src="js/landing-ambient.js"></script>
+  <script src="js/page-transitions.js"></script>
+  <script src="js/cookie-consent.js?v=1"></script>
+</body>
+</html>

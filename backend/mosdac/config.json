@@ -1,0 +1,23 @@
+{
+    "user_credentials": {
+        "username/email": "kiran07",
+        "password": "Kiran@805073"
+    },
+
+    "search_parameters": {
+        "datasetId": "E06OCM_L2C_LAC_EV",
+        "startTime": "2026-09-20",
+        "endTime": "2026-09-23",
+        "count": "10",
+        "boundingBox": "74.70,16.10,74.95,16.30",
+        "gId": ""
+    },
+
+    "download_settings": {
+        "download_path": "E:/Major/smart-agriculture/backend/mosdac/downloads/",
+        "organize_by_date": true,
+        "skip_user_input": false,
+        "generate_error_logs": true,
+        "error_logs_dir": "E:/Major/smart-agriculture/backend/mosdac/logs/"
+    }
+}

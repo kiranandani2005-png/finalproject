@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Officer Dashboard | Smart Agriculture</title>
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="stylesheet" href="css/farmer.css?v=24">
+  <link rel="stylesheet" href="css/weather.css?v=3">
+  <link rel="stylesheet" href="css/features.css?v=1">
+  <link rel="stylesheet" href="css/cookie-consent.css?v=1">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script>
+    // Fast client-side guard: enforce officer session before rendering page
+    (function () {
+      try {
+        var t = sessionStorage.getItem("sa_token") || localStorage.getItem("sa_token_officer");
+        var u = JSON.parse(sessionStorage.getItem("sa_user") || localStorage.getItem("sa_user_officer") || "null");
+        if (!t || !u) { window.location.replace("officer-login"); return; }
+        if (u.role !== "officer") {
+          if (u.role === "admin") { window.location.replace("dashboard-admin.html"); return; }
+          if (u.role === "farmer") { window.location.replace("dashboard-farmer.html"); return; }
+          window.location.replace("officer-login");
+        }
+      } catch (e) { window.location.replace("officer-login"); }
+    })();
+  </script>
+</head>
+<body class="dash-body">
+  <div class="dash-wrap">
+    <div class="dash-top">
+      <div class="dash-brand">
+        <div class="logo"><i class="fa-solid fa-landmark"></i></div>
+        <h2>Smart Agriculture<small>Officer Dashboard</small></h2>
+      </div>
+      <div class="dash-user">
+        <span class="role-chip officer">Officer</span>
+        <span id="userName" style="font-weight:600;color:var(--text);font-size:.9rem"></span>
+        <button class="btn-logout" onclick="logout()"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+      </div>
+    </div>
+
+    <!-- Officer Agricultural Governance Banner -->
+    <div class="dash-hero-banner officer-banner">
+      <div class="dash-hero-badge"><i class="fa-solid fa-building-columns"></i> Karnataka State Agricultural Extension</div>
+      <h1>Agricultural Officer Command Console</h1>
+      <p>District Field Monitoring &bull; Farmer Advisory &bull; Pest Outbreak Response &bull; Direct Farmgate Supervision</p>
+    </div>
+
+    <!-- Quick Access Section (Primary Landing View) -->
+    <div class="panel" style="margin-bottom:24px">
+      <div class="fd-sec" style="margin:0 0 16px 0">
+        <i class="badge-ic fa-solid fa-bolt"></i>
+        <h3 style="font-size:1.1rem;font-weight:700">Quick Access</h3>
+      </div>
+      <div class="fd-quick">
+        <a class="fd-qcard" href="javascript:void(0)" onclick="openFeatureView('marketplace')" style="--accent:#2e7d32">
+          <div class="qi" style="background:#2e7d32"><i class="fa-solid fa-store"></i></div>
+          <h4>Agri Store</h4>
+          <small>Buy &amp; sell produce directly, no middlemen</small>
+          <i class="fa-solid fa-arrow-right arr"></i>
+        </a>
+        <a class="fd-qcard" href="javascript:void(0)" onclick="openFeatureView('cropmatch')" style="--accent:#6a1b9a">
+          <div class="qi" style="background:#6a1b9a"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <h4>Crop Advisor</h4>
+          <small>Best crop suggestions for your field</small>
+          <i class="fa-solid fa-arrow-right arr"></i>
+        </a>
+        <a class="fd-qcard" href="javascript:void(0)" onclick="openFeatureView('fertilizer')" style="--accent:#00838f">
+          <div class="qi" style="background:#00838f"><i class="fa-solid fa-flask-vial"></i></div>
+          <h4>Fertilizer Guide</h4>
+          <small>Right fertilizer, right quantity, right time</small>
+          <i class="fa-solid fa-arrow-right arr"></i>
+        </a>
+        <a class="fd-qcard" href="javascript:void(0)" onclick="openFeatureView('disease')" style="--accent:#c62828">
+          <div class="qi" style="background:#c62828"><i class="fa-solid fa-camera"></i></div>
+          <h4>Disease Detector</h4>
+          <small>Identify crop diseases from photos</small>
+          <i class="fa-solid fa-arrow-right arr"></i>
+        </a>
+        <a class="fd-qcard" href="javascript:void(0)" onclick="openFeatureView('mandi')" style="--accent:#e65100">
+          <div class="qi" style="background:#e65100"><i class="fa-solid fa-chart-line"></i></div>
+          <h4>APMC / Mandi Rates</h4>
+          <small>Live market prices for your produce</small>
+          <i class="fa-solid fa-arrow-right arr"></i>
+        </a>
+        <a class="fd-qcard" href="javascript:void(0)" onclick="openFeatureView('schemes')" style="--accent:#1565c0">
+          <div class="qi" style="background:#1565c0"><i class="fa-solid fa-landmark"></i></div>
+          <h4>Government Schemes</h4>
+          <small>Subsidies &amp; schemes for farmers</small>
+          <i class="fa-solid fa-arrow-right arr"></i>
+        </a>
+        <a class="fd-qcard" href="javascript:void(0)" onclick="openFeatureView('weather')" style="--accent:#0277bd">
+          <div class="qi" style="background:#0277bd"><i class="fa-solid fa-cloud-sun-rain"></i></div>
+          <h4>Weather</h4>
+          <small>Forecasts &amp; farming weather alerts</small>
+          <i class="fa-solid fa-arrow-right arr"></i>
+        </a>
+        <a class="fd-qcard" href="javascript:void(0)" onclick="openFeatureView('advisory')" style="--accent:#0f766e">
+          <div class="qi" style="background:#0f766e"><i class="fa-solid fa-clipboard-check"></i></div>
+          <h4>Personal Advisory</h4>
+          <small>Personal crop advisory, location &amp; expert guidance</small>
+          <i class="fa-solid fa-arrow-right arr"></i>
+        </a>
+        <a class="fd-qcard" href="javascript:void(0)" onclick="openFeatureView('news')" style="--accent:#37474f">
+          <div class="qi" style="background:#37474f"><i class="fa-solid fa-newspaper"></i></div>
+          <h4>Agriculture News</h4>
+          <small>Latest news from the agriculture world</small>
+          <i class="fa-solid fa-arrow-right arr"></i>
+        </a>
+        <a class="fd-qcard" href="javascript:void(0)" onclick="openFeatureView('community_forum')" style="--accent:#1b5e20">
+          <div class="qi" style="background:#1b5e20"><i class="fa-solid fa-users-line"></i></div>
+          <h4>Community &amp; Advisory Forum</h4>
+          <small>Farmer inquiries, officer advisories &amp; community discussions</small>
+          <i class="fa-solid fa-arrow-right arr"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Active Feature View Display Container -->
+    <div id="moduleView" style="display:none;margin-bottom:24px"></div>
+
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/api.js?v=6"></script>
+  <script src="js/auth.js?v=4"></script>
+  <script src="js/places-search.js?v=1"></script>
+  <script src="js/weather.js?v=3"></script>
+  <script src="js/disease.js?v=4"></script>
+  <script src="js/mandi.js?v=23"></script>
+  <script src="js/schemes.js?v=21"></script>
+  <script src="js/officer-mandi.js?v=1"></script>
+  <script src="js/officer-disease.js?v=1"></script>
+  <script src="js/officer-schemes.js?v=2"></script>
+  <script src="js/advisory-officer.js?v=1"></script>
+  <script src="js/community-farmer.js?v=4"></script>
+  <script src="js/features-farmer.js?v=15"></script>
+  <script src="js/features-staff.js?v=2"></script>
+  <script src="js/management-staff.js?v=6"></script>
+  <script src="js/officer-agri-store.js?v=3"></script>
+  <script src="js/dashboard-officer.js?v=9"></script>
+  <script src="js/cookie-consent.js?v=1"></script>
+  <script src="js/tilt-effects.js?v=1"></script>
+  <script src="js/page-transitions.js?v=1"></script>
+  <!-- Floating WhatsApp Support Button -->
+  <a href="https://wa.me/919380448143?text=Hello%20Smart%20Agriculture%20Support%2C%20I%20need%20assistance."
+     class="whatsapp-float" onclick="window.open('https://wa.me/919380448143?text=' + encodeURIComponent('Hello Smart Agriculture Support, I need assistance.'), '_blank'); return false;"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Contact Smart Agriculture Support on WhatsApp"
+     title="Chat with Agri Support on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="whatsapp-float-text">Need Help? Chat with Us</span>
+  </a>
+</body>
+</html>

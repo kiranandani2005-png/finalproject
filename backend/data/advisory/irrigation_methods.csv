@@ -1,0 +1,6 @@
+method_key,method_name,application_efficiency_pct,distribution_uniformity,evaporation_loss_factor,suitable_crops,description
+drip,Drip / Micro-Irrigation,90.0,0.92,0.1,"Horticultural crops, sugarcane, cotton, vegetables, orchards",Applies water directly to crop root zone at low pressure. Highest water-use efficiency.
+sprinkler,Sprinkler Irrigation,75.0,0.8,0.25,"Wheat, pulses, oilseeds, groundnut, millets",Simulates natural rainfall over canopy. Prone to wind drift when wind > 15 km/h.
+furrow,Furrow / Ridge & Bed Irrigation,60.0,0.7,0.4,"Row crops, cotton, maize, potato, sugarcane, vegetables",Water flows through shallow channels between crop rows. Moderately efficient.
+flood_basin,Surface Flood / Basin Irrigation,50.0,0.6,0.5,"Paddy (wetland rice), fodder grasses",Traditional inundation. Higher deep percolation and surface evaporation losses.
+rainfed,Rainfed / Protective Supplemental,65.0,0.65,0.35,"Millets, pulses, rainfed oilseeds",Primarily relies on effective rainfall with 1-2 life-saving protective irrigations.

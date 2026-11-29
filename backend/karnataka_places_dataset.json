@@ -1,0 +1,1834 @@
+[
+  {
+    "name": "Umarani",
+    "type": "village",
+    "taluk": "Chikodi",
+    "district": "Belagavi",
+    "lat": 16.400864,
+    "lon": 74.628943
+  },
+  {
+    "name": "Handigund",
+    "type": "village",
+    "taluk": "Raibag",
+    "district": "Belagavi",
+    "lat": 16.4851,
+    "lon": 74.8194
+  },
+  {
+    "name": "Harugeri",
+    "type": "village",
+    "taluk": "Raibag",
+    "district": "Belagavi",
+    "lat": 16.5414,
+    "lon": 74.9658
+  },
+  {
+    "name": "Kudachi",
+    "type": "town",
+    "taluk": "Raibag",
+    "district": "Belagavi",
+    "lat": 16.6378,
+    "lon": 74.8464
+  },
+  {
+    "name": "Chinchali",
+    "type": "village",
+    "taluk": "Raibag",
+    "district": "Belagavi",
+    "lat": 16.5869,
+    "lon": 74.7936
+  },
+  {
+    "name": "Raybag",
+    "type": "taluk",
+    "taluk": "Raibag",
+    "district": "Belagavi",
+    "lat": 16.49,
+    "lon": 74.778
+  },
+  {
+    "name": "Chikodi",
+    "type": "taluk",
+    "taluk": "Chikodi",
+    "district": "Belagavi",
+    "lat": 16.43,
+    "lon": 74.59
+  },
+  {
+    "name": "Ankali",
+    "type": "village",
+    "taluk": "Chikodi",
+    "district": "Belagavi",
+    "lat": 16.55,
+    "lon": 74.65
+  },
+  {
+    "name": "Athani",
+    "type": "taluk",
+    "taluk": "Athani",
+    "district": "Belagavi",
+    "lat": 16.73,
+    "lon": 75.06
+  },
+  {
+    "name": "Ugar",
+    "type": "town",
+    "taluk": "Athani",
+    "district": "Belagavi",
+    "lat": 16.6667,
+    "lon": 74.8333
+  },
+  {
+    "name": "Shedbal",
+    "type": "town",
+    "taluk": "Kagawad",
+    "district": "Belagavi",
+    "lat": 16.68,
+    "lon": 74.78
+  },
+  {
+    "name": "Kagawad",
+    "type": "taluk",
+    "taluk": "Kagawad",
+    "district": "Belagavi",
+    "lat": 16.69,
+    "lon": 74.71
+  },
+  {
+    "name": "Belagavi",
+    "type": "city",
+    "taluk": "Belagavi",
+    "district": "Belagavi",
+    "lat": 15.8497,
+    "lon": 74.4977
+  },
+  {
+    "name": "Gokak",
+    "type": "taluk",
+    "taluk": "Gokak",
+    "district": "Belagavi",
+    "lat": 16.17,
+    "lon": 74.82
+  },
+  {
+    "name": "Hukkeri",
+    "type": "taluk",
+    "taluk": "Hukkeri",
+    "district": "Belagavi",
+    "lat": 16.23,
+    "lon": 74.6
+  },
+  {
+    "name": "Sankeshwar",
+    "type": "town",
+    "taluk": "Hukkeri",
+    "district": "Belagavi",
+    "lat": 16.26,
+    "lon": 74.48
+  },
+  {
+    "name": "Nipani",
+    "type": "taluk",
+    "taluk": "Nipani",
+    "district": "Belagavi",
+    "lat": 16.4,
+    "lon": 74.38
+  },
+  {
+    "name": "Bailhongal",
+    "type": "taluk",
+    "taluk": "Bailhongal",
+    "district": "Belagavi",
+    "lat": 15.82,
+    "lon": 74.86
+  },
+  {
+    "name": "Saundatti",
+    "type": "taluk",
+    "taluk": "Saundatti",
+    "district": "Belagavi",
+    "lat": 15.77,
+    "lon": 75.12
+  },
+  {
+    "name": "Ramdurg",
+    "type": "taluk",
+    "taluk": "Ramdurg",
+    "district": "Belagavi",
+    "lat": 15.95,
+    "lon": 75.3
+  },
+  {
+    "name": "Khanapur",
+    "type": "taluk",
+    "taluk": "Khanapur",
+    "district": "Belagavi",
+    "lat": 15.64,
+    "lon": 74.51
+  },
+  {
+    "name": "Mudalagi",
+    "type": "taluk",
+    "taluk": "Mudalagi",
+    "district": "Belagavi",
+    "lat": 16.33,
+    "lon": 75.04
+  },
+  {
+    "name": "Kittur",
+    "type": "taluk",
+    "taluk": "Kittur",
+    "district": "Belagavi",
+    "lat": 15.6,
+    "lon": 74.79
+  },
+  {
+    "name": "Hangal",
+    "type": "taluk",
+    "taluk": "Hanagal",
+    "district": "Haveri",
+    "lat": 14.7617,
+    "lon": 75.1275
+  },
+  {
+    "name": "Hanagal",
+    "type": "taluk",
+    "taluk": "Hanagal",
+    "district": "Haveri",
+    "lat": 14.7617,
+    "lon": 75.1275
+  },
+  {
+    "name": "Haveri",
+    "type": "city",
+    "taluk": "Haveri",
+    "district": "Haveri",
+    "lat": 14.7972,
+    "lon": 75.4022
+  },
+  {
+    "name": "Byadgi",
+    "type": "taluk",
+    "taluk": "Byadgi",
+    "district": "Haveri",
+    "lat": 14.68,
+    "lon": 75.49
+  },
+  {
+    "name": "Ranibennur",
+    "type": "taluk",
+    "taluk": "Ranibennur",
+    "district": "Haveri",
+    "lat": 14.62,
+    "lon": 75.62
+  },
+  {
+    "name": "Hirekerur",
+    "type": "taluk",
+    "taluk": "Hirekerur",
+    "district": "Haveri",
+    "lat": 14.47,
+    "lon": 75.39
+  },
+  {
+    "name": "Rattihalli",
+    "type": "taluk",
+    "taluk": "Rattihalli",
+    "district": "Haveri",
+    "lat": 14.52,
+    "lon": 75.52
+  },
+  {
+    "name": "Shiggaon",
+    "type": "taluk",
+    "taluk": "Shiggaon",
+    "district": "Haveri",
+    "lat": 14.99,
+    "lon": 75.23
+  },
+  {
+    "name": "Savanur",
+    "type": "taluk",
+    "taluk": "Savanur",
+    "district": "Haveri",
+    "lat": 14.97,
+    "lon": 75.34
+  },
+  {
+    "name": "Belur",
+    "type": "taluk",
+    "taluk": "Belur",
+    "district": "Hassan",
+    "lat": 13.1622,
+    "lon": 75.8576
+  },
+  {
+    "name": "Hassan",
+    "type": "city",
+    "taluk": "Hassan",
+    "district": "Hassan",
+    "lat": 13.0033,
+    "lon": 76.1004
+  },
+  {
+    "name": "Alur",
+    "type": "taluk",
+    "taluk": "Alur",
+    "district": "Hassan",
+    "lat": 12.98,
+    "lon": 75.98
+  },
+  {
+    "name": "Arsikere",
+    "type": "taluk",
+    "taluk": "Arsikere",
+    "district": "Hassan",
+    "lat": 13.31,
+    "lon": 76.26
+  },
+  {
+    "name": "Channarayapatna",
+    "type": "taluk",
+    "taluk": "Channarayapatna",
+    "district": "Hassan",
+    "lat": 12.9,
+    "lon": 76.39
+  },
+  {
+    "name": "Holenarasipura",
+    "type": "taluk",
+    "taluk": "Holenarasipura",
+    "district": "Hassan",
+    "lat": 12.79,
+    "lon": 76.24
+  },
+  {
+    "name": "Sakleshpur",
+    "type": "taluk",
+    "taluk": "Sakleshpur",
+    "district": "Hassan",
+    "lat": 12.97,
+    "lon": 75.78
+  },
+  {
+    "name": "Arkalgud",
+    "type": "taluk",
+    "taluk": "Arkalgud",
+    "district": "Hassan",
+    "lat": 12.77,
+    "lon": 76.06
+  },
+  {
+    "name": "Ballari",
+    "type": "city",
+    "taluk": "Ballari",
+    "district": "Ballari",
+    "lat": 15.1394,
+    "lon": 76.9214
+  },
+  {
+    "name": "Bellary",
+    "type": "city",
+    "taluk": "Ballari",
+    "district": "Ballari",
+    "lat": 15.1394,
+    "lon": 76.9214
+  },
+  {
+    "name": "Sanduru",
+    "type": "taluk",
+    "taluk": "Sanduru",
+    "district": "Ballari",
+    "lat": 15.09,
+    "lon": 76.55
+  },
+  {
+    "name": "Siruguppa",
+    "type": "taluk",
+    "taluk": "Siruguppa",
+    "district": "Ballari",
+    "lat": 15.63,
+    "lon": 76.9
+  },
+  {
+    "name": "Kampli",
+    "type": "taluk",
+    "taluk": "Kampli",
+    "district": "Ballari",
+    "lat": 15.4,
+    "lon": 76.6
+  },
+  {
+    "name": "Kurugodu",
+    "type": "taluk",
+    "taluk": "Kurugodu",
+    "district": "Ballari",
+    "lat": 15.34,
+    "lon": 76.81
+  },
+  {
+    "name": "Hosapete",
+    "type": "taluk",
+    "taluk": "Hosapete",
+    "district": "Vijayanagara",
+    "lat": 15.27,
+    "lon": 76.39
+  },
+  {
+    "name": "Hospet",
+    "type": "city",
+    "taluk": "Hosapete",
+    "district": "Vijayanagara",
+    "lat": 15.27,
+    "lon": 76.39
+  },
+  {
+    "name": "Hagaribommanahalli",
+    "type": "taluk",
+    "taluk": "Hagaribommanahalli",
+    "district": "Vijayanagara",
+    "lat": 15.07,
+    "lon": 76.01
+  },
+  {
+    "name": "Harapanahalli",
+    "type": "taluk",
+    "taluk": "Harapanahalli",
+    "district": "Vijayanagara",
+    "lat": 14.8,
+    "lon": 75.99
+  },
+  {
+    "name": "Hoovina Hadagali",
+    "type": "taluk",
+    "taluk": "Hoovina Hadagali",
+    "district": "Vijayanagara",
+    "lat": 15.02,
+    "lon": 75.93
+  },
+  {
+    "name": "Kudligi",
+    "type": "taluk",
+    "taluk": "Kudligi",
+    "district": "Vijayanagara",
+    "lat": 14.9,
+    "lon": 76.39
+  },
+  {
+    "name": "Kotturu",
+    "type": "taluk",
+    "taluk": "Kotturu",
+    "district": "Vijayanagara",
+    "lat": 14.82,
+    "lon": 76.22
+  },
+  {
+    "name": "Bagalkote",
+    "type": "city",
+    "taluk": "Bagalkote",
+    "district": "Bagalkote",
+    "lat": 16.1875,
+    "lon": 75.6983
+  },
+  {
+    "name": "Badami",
+    "type": "taluk",
+    "taluk": "Badami",
+    "district": "Bagalkote",
+    "lat": 15.92,
+    "lon": 75.68
+  },
+  {
+    "name": "Jamkhandi",
+    "type": "taluk",
+    "taluk": "Jamkhandi",
+    "district": "Bagalkote",
+    "lat": 16.51,
+    "lon": 75.29
+  },
+  {
+    "name": "Mudhol",
+    "type": "taluk",
+    "taluk": "Mudhol",
+    "district": "Bagalkote",
+    "lat": 16.35,
+    "lon": 75.28
+  },
+  {
+    "name": "Bilagi",
+    "type": "taluk",
+    "taluk": "Bilagi",
+    "district": "Bagalkote",
+    "lat": 16.35,
+    "lon": 75.62
+  },
+  {
+    "name": "Hungund",
+    "type": "taluk",
+    "taluk": "Hungund",
+    "district": "Bagalkote",
+    "lat": 16.06,
+    "lon": 76.06
+  },
+  {
+    "name": "Ilkal",
+    "type": "taluk",
+    "taluk": "Ilkal",
+    "district": "Bagalkote",
+    "lat": 15.96,
+    "lon": 76.12
+  },
+  {
+    "name": "Rabkavi Banhatti",
+    "type": "taluk",
+    "taluk": "Rabkavi Banhatti",
+    "district": "Bagalkote",
+    "lat": 16.48,
+    "lon": 75.12
+  },
+  {
+    "name": "Guledgudda",
+    "type": "taluk",
+    "taluk": "Guledgudda",
+    "district": "Bagalkote",
+    "lat": 16.05,
+    "lon": 75.83
+  },
+  {
+    "name": "Bagepalli",
+    "type": "taluk",
+    "taluk": "Bagepalli",
+    "district": "Chikkaballapura",
+    "lat": 13.7844,
+    "lon": 77.7944
+  },
+  {
+    "name": "Chikkaballapura",
+    "type": "city",
+    "taluk": "Chikkaballapura",
+    "district": "Chikkaballapura",
+    "lat": 13.4325,
+    "lon": 77.7275
+  },
+  {
+    "name": "Chintamani",
+    "type": "taluk",
+    "taluk": "Chintamani",
+    "district": "Chikkaballapura",
+    "lat": 13.4,
+    "lon": 78.06
+  },
+  {
+    "name": "Gauribidanur",
+    "type": "taluk",
+    "taluk": "Gauribidanur",
+    "district": "Chikkaballapura",
+    "lat": 13.61,
+    "lon": 77.52
+  },
+  {
+    "name": "Gudibande",
+    "type": "taluk",
+    "taluk": "Gudibande",
+    "district": "Chikkaballapura",
+    "lat": 13.67,
+    "lon": 77.7
+  },
+  {
+    "name": "Sidlaghatta",
+    "type": "taluk",
+    "taluk": "Sidlaghatta",
+    "district": "Chikkaballapura",
+    "lat": 13.39,
+    "lon": 77.86
+  },
+  {
+    "name": "Raichur",
+    "type": "city",
+    "taluk": "Raichur",
+    "district": "Raichur",
+    "lat": 16.212,
+    "lon": 77.3439
+  },
+  {
+    "name": "Manvi",
+    "type": "taluk",
+    "taluk": "Manvi",
+    "district": "Raichur",
+    "lat": 15.99,
+    "lon": 77.05
+  },
+  {
+    "name": "Sindhanur",
+    "type": "taluk",
+    "taluk": "Sindhanur",
+    "district": "Raichur",
+    "lat": 15.77,
+    "lon": 76.76
+  },
+  {
+    "name": "Devadurga",
+    "type": "taluk",
+    "taluk": "Devadurga",
+    "district": "Raichur",
+    "lat": 16.42,
+    "lon": 76.93
+  },
+  {
+    "name": "Lingsugur",
+    "type": "taluk",
+    "taluk": "Lingsugur",
+    "district": "Raichur",
+    "lat": 16.16,
+    "lon": 76.52
+  },
+  {
+    "name": "Maski",
+    "type": "taluk",
+    "taluk": "Maski",
+    "district": "Raichur",
+    "lat": 15.96,
+    "lon": 76.66
+  },
+  {
+    "name": "Sirwar",
+    "type": "taluk",
+    "taluk": "Sirwar",
+    "district": "Raichur",
+    "lat": 16.14,
+    "lon": 77.01
+  },
+  {
+    "name": "Bantwal",
+    "type": "taluk",
+    "taluk": "Bantwal",
+    "district": "Dakshina Kannada",
+    "lat": 12.8944,
+    "lon": 75.035
+  },
+  {
+    "name": "Belthangady",
+    "type": "taluk",
+    "taluk": "Belthangady",
+    "district": "Dakshina Kannada",
+    "lat": 13.0,
+    "lon": 75.25
+  },
+  {
+    "name": "Mangaluru",
+    "type": "city",
+    "taluk": "Mangaluru",
+    "district": "Dakshina Kannada",
+    "lat": 12.9141,
+    "lon": 74.856
+  },
+  {
+    "name": "Puttur",
+    "type": "taluk",
+    "taluk": "Puttur",
+    "district": "Dakshina Kannada",
+    "lat": 12.77,
+    "lon": 75.2
+  },
+  {
+    "name": "Sullia",
+    "type": "taluk",
+    "taluk": "Sullia",
+    "district": "Dakshina Kannada",
+    "lat": 12.56,
+    "lon": 75.39
+  },
+  {
+    "name": "Moodabidri",
+    "type": "taluk",
+    "taluk": "Moodabidri",
+    "district": "Dakshina Kannada",
+    "lat": 13.07,
+    "lon": 74.99
+  },
+  {
+    "name": "Kadaba",
+    "type": "taluk",
+    "taluk": "Kadaba",
+    "district": "Dakshina Kannada",
+    "lat": 12.81,
+    "lon": 75.46
+  },
+  {
+    "name": "Udupi",
+    "type": "city",
+    "taluk": "Udupi",
+    "district": "Udupi",
+    "lat": 13.3409,
+    "lon": 74.7421
+  },
+  {
+    "name": "Kundapura",
+    "type": "taluk",
+    "taluk": "Kundapura",
+    "district": "Udupi",
+    "lat": 13.62,
+    "lon": 74.69
+  },
+  {
+    "name": "Karkala",
+    "type": "taluk",
+    "taluk": "Karkala",
+    "district": "Udupi",
+    "lat": 13.21,
+    "lon": 74.99
+  },
+  {
+    "name": "Kaup",
+    "type": "taluk",
+    "taluk": "Kaup",
+    "district": "Udupi",
+    "lat": 13.22,
+    "lon": 74.75
+  },
+  {
+    "name": "Byndoor",
+    "type": "taluk",
+    "taluk": "Byndoor",
+    "district": "Udupi",
+    "lat": 13.87,
+    "lon": 74.63
+  },
+  {
+    "name": "Brahmavara",
+    "type": "taluk",
+    "taluk": "Brahmavara",
+    "district": "Udupi",
+    "lat": 13.43,
+    "lon": 74.75
+  },
+  {
+    "name": "Hebri",
+    "type": "taluk",
+    "taluk": "Hebri",
+    "district": "Udupi",
+    "lat": 13.37,
+    "lon": 75.02
+  },
+  {
+    "name": "Bangarapet",
+    "type": "taluk",
+    "taluk": "Bangarapet",
+    "district": "Kolar",
+    "lat": 12.9961,
+    "lon": 78.2014
+  },
+  {
+    "name": "Kolar",
+    "type": "city",
+    "taluk": "Kolar",
+    "district": "Kolar",
+    "lat": 13.1367,
+    "lon": 78.1292
+  },
+  {
+    "name": "Malur",
+    "type": "taluk",
+    "taluk": "Malur",
+    "district": "Kolar",
+    "lat": 13.0,
+    "lon": 77.94
+  },
+  {
+    "name": "Mulbagal",
+    "type": "taluk",
+    "taluk": "Mulbagal",
+    "district": "Kolar",
+    "lat": 13.16,
+    "lon": 78.39
+  },
+  {
+    "name": "Srinivaspur",
+    "type": "taluk",
+    "taluk": "Srinivaspur",
+    "district": "Kolar",
+    "lat": 13.34,
+    "lon": 78.21
+  },
+  {
+    "name": "KGF",
+    "type": "city",
+    "taluk": "KGF",
+    "district": "Kolar",
+    "lat": 12.96,
+    "lon": 78.27
+  },
+  {
+    "name": "Bengaluru",
+    "type": "state_capital",
+    "taluk": "Bengaluru North",
+    "district": "Bengaluru Urban",
+    "lat": 12.9716,
+    "lon": 77.5946
+  },
+  {
+    "name": "Anekal",
+    "type": "taluk",
+    "taluk": "Anekal",
+    "district": "Bengaluru Urban",
+    "lat": 12.71,
+    "lon": 77.7
+  },
+  {
+    "name": "Yelahanka",
+    "type": "taluk",
+    "taluk": "Yelahanka",
+    "district": "Bengaluru Urban",
+    "lat": 13.1,
+    "lon": 77.6
+  },
+  {
+    "name": "Devanahalli",
+    "type": "taluk",
+    "taluk": "Devanahalli",
+    "district": "Bengaluru Rural",
+    "lat": 13.25,
+    "lon": 77.71
+  },
+  {
+    "name": "Doddaballapura",
+    "type": "taluk",
+    "taluk": "Doddaballapura",
+    "district": "Bengaluru Rural",
+    "lat": 13.29,
+    "lon": 77.54
+  },
+  {
+    "name": "Hosakote",
+    "type": "taluk",
+    "taluk": "Hosakote",
+    "district": "Bengaluru Rural",
+    "lat": 13.07,
+    "lon": 77.8
+  },
+  {
+    "name": "Nelamangala",
+    "type": "taluk",
+    "taluk": "Nelamangala",
+    "district": "Bengaluru Rural",
+    "lat": 13.1,
+    "lon": 77.39
+  },
+  {
+    "name": "Dharwad",
+    "type": "city",
+    "taluk": "Dharwad",
+    "district": "Dharwad",
+    "lat": 15.4589,
+    "lon": 75.0078
+  },
+  {
+    "name": "Hubballi",
+    "type": "city",
+    "taluk": "Hubballi",
+    "district": "Dharwad",
+    "lat": 15.3647,
+    "lon": 75.124
+  },
+  {
+    "name": "Kalghatgi",
+    "type": "taluk",
+    "taluk": "Kalghatgi",
+    "district": "Dharwad",
+    "lat": 15.18,
+    "lon": 74.97
+  },
+  {
+    "name": "Kundgol",
+    "type": "taluk",
+    "taluk": "Kundgol",
+    "district": "Dharwad",
+    "lat": 15.25,
+    "lon": 75.25
+  },
+  {
+    "name": "Navalgund",
+    "type": "taluk",
+    "taluk": "Navalgund",
+    "district": "Dharwad",
+    "lat": 15.56,
+    "lon": 75.36
+  },
+  {
+    "name": "Alnavar",
+    "type": "taluk",
+    "taluk": "Alnavar",
+    "district": "Dharwad",
+    "lat": 15.43,
+    "lon": 74.73
+  },
+  {
+    "name": "Annigeri",
+    "type": "taluk",
+    "taluk": "Annigeri",
+    "district": "Dharwad",
+    "lat": 15.43,
+    "lon": 75.43
+  },
+  {
+    "name": "Gadag",
+    "type": "city",
+    "taluk": "Gadag",
+    "district": "Gadag",
+    "lat": 15.4319,
+    "lon": 75.6358
+  },
+  {
+    "name": "Nargund",
+    "type": "taluk",
+    "taluk": "Nargund",
+    "district": "Gadag",
+    "lat": 15.72,
+    "lon": 75.39
+  },
+  {
+    "name": "Ron",
+    "type": "taluk",
+    "taluk": "Ron",
+    "district": "Gadag",
+    "lat": 15.7,
+    "lon": 75.73
+  },
+  {
+    "name": "Shirahatti",
+    "type": "taluk",
+    "taluk": "Shirahatti",
+    "district": "Gadag",
+    "lat": 15.18,
+    "lon": 75.58
+  },
+  {
+    "name": "Mundargi",
+    "type": "taluk",
+    "taluk": "Mundargi",
+    "district": "Gadag",
+    "lat": 15.21,
+    "lon": 75.88
+  },
+  {
+    "name": "Gajendragad",
+    "type": "taluk",
+    "taluk": "Gajendragad",
+    "district": "Gadag",
+    "lat": 15.74,
+    "lon": 75.98
+  },
+  {
+    "name": "Lakshmeshwar",
+    "type": "taluk",
+    "taluk": "Lakshmeshwar",
+    "district": "Gadag",
+    "lat": 15.13,
+    "lon": 75.47
+  },
+  {
+    "name": "Vijayapura",
+    "type": "city",
+    "taluk": "Vijayapura",
+    "district": "Vijayapura",
+    "lat": 16.8302,
+    "lon": 75.71
+  },
+  {
+    "name": "Basavana Bagevadi",
+    "type": "taluk",
+    "taluk": "Basavana Bagevadi",
+    "district": "Vijayapura",
+    "lat": 16.58,
+    "lon": 75.97
+  },
+  {
+    "name": "Bagevadi",
+    "type": "taluk",
+    "taluk": "Basavana Bagevadi",
+    "district": "Vijayapura",
+    "lat": 16.58,
+    "lon": 75.97
+  },
+  {
+    "name": "Indi",
+    "type": "taluk",
+    "taluk": "Indi",
+    "district": "Vijayapura",
+    "lat": 17.18,
+    "lon": 75.96
+  },
+  {
+    "name": "Sindagi",
+    "type": "taluk",
+    "taluk": "Sindagi",
+    "district": "Vijayapura",
+    "lat": 16.92,
+    "lon": 76.24
+  },
+  {
+    "name": "Muddebihal",
+    "type": "taluk",
+    "taluk": "Muddebihal",
+    "district": "Vijayapura",
+    "lat": 16.34,
+    "lon": 76.13
+  },
+  {
+    "name": "Chadchan",
+    "type": "taluk",
+    "taluk": "Chadchan",
+    "district": "Vijayapura",
+    "lat": 17.37,
+    "lon": 75.68
+  },
+  {
+    "name": "Talikoti",
+    "type": "taluk",
+    "taluk": "Talikoti",
+    "district": "Vijayapura",
+    "lat": 16.48,
+    "lon": 76.31
+  },
+  {
+    "name": "Tikota",
+    "type": "taluk",
+    "taluk": "Tikota",
+    "district": "Vijayapura",
+    "lat": 16.85,
+    "lon": 75.52
+  },
+  {
+    "name": "Babaleshwar",
+    "type": "taluk",
+    "taluk": "Babaleshwar",
+    "district": "Vijayapura",
+    "lat": 16.66,
+    "lon": 75.54
+  },
+  {
+    "name": "Kolhar",
+    "type": "taluk",
+    "taluk": "Kolhar",
+    "district": "Vijayapura",
+    "lat": 16.5,
+    "lon": 75.82
+  },
+  {
+    "name": "Nidagundi",
+    "type": "taluk",
+    "taluk": "Nidagundi",
+    "district": "Vijayapura",
+    "lat": 16.36,
+    "lon": 75.93
+  },
+  {
+    "name": "Devar Hippargi",
+    "type": "taluk",
+    "taluk": "Devar Hippargi",
+    "district": "Vijayapura",
+    "lat": 16.79,
+    "lon": 76.04
+  },
+  {
+    "name": "Kalaburagi",
+    "type": "city",
+    "taluk": "Kalaburagi",
+    "district": "Kalaburagi",
+    "lat": 17.3297,
+    "lon": 76.8343
+  },
+  {
+    "name": "Aland",
+    "type": "taluk",
+    "taluk": "Aland",
+    "district": "Kalaburagi",
+    "lat": 17.57,
+    "lon": 76.57
+  },
+  {
+    "name": "Afzalpur",
+    "type": "taluk",
+    "taluk": "Afzalpur",
+    "district": "Kalaburagi",
+    "lat": 17.2,
+    "lon": 76.36
+  },
+  {
+    "name": "Chincholi",
+    "type": "taluk",
+    "taluk": "Chincholi",
+    "district": "Kalaburagi",
+    "lat": 17.47,
+    "lon": 77.43
+  },
+  {
+    "name": "Sedam",
+    "type": "taluk",
+    "taluk": "Sedam",
+    "district": "Kalaburagi",
+    "lat": 17.18,
+    "lon": 77.28
+  },
+  {
+    "name": "Chittapur",
+    "type": "taluk",
+    "taluk": "Chittapur",
+    "district": "Kalaburagi",
+    "lat": 17.12,
+    "lon": 77.08
+  },
+  {
+    "name": "Jevargi",
+    "type": "taluk",
+    "taluk": "Jevargi",
+    "district": "Kalaburagi",
+    "lat": 17.02,
+    "lon": 76.77
+  },
+  {
+    "name": "Shahabad",
+    "type": "taluk",
+    "taluk": "Shahabad",
+    "district": "Kalaburagi",
+    "lat": 17.13,
+    "lon": 76.93
+  },
+  {
+    "name": "Yadgir",
+    "type": "city",
+    "taluk": "Yadgir",
+    "district": "Yadgir",
+    "lat": 16.77,
+    "lon": 77.14
+  },
+  {
+    "name": "Shahapur",
+    "type": "taluk",
+    "taluk": "Shahapur",
+    "district": "Yadgir",
+    "lat": 16.7,
+    "lon": 76.84
+  },
+  {
+    "name": "Shorapur",
+    "type": "taluk",
+    "taluk": "Shorapur",
+    "district": "Yadgir",
+    "lat": 16.52,
+    "lon": 76.76
+  },
+  {
+    "name": "Gurmatkal",
+    "type": "taluk",
+    "taluk": "Gurmatkal",
+    "district": "Yadgir",
+    "lat": 16.87,
+    "lon": 77.39
+  },
+  {
+    "name": "Hunasagi",
+    "type": "taluk",
+    "taluk": "Hunasagi",
+    "district": "Yadgir",
+    "lat": 16.45,
+    "lon": 76.51
+  },
+  {
+    "name": "Bidar",
+    "type": "city",
+    "taluk": "Bidar",
+    "district": "Bidar",
+    "lat": 17.9104,
+    "lon": 77.5199
+  },
+  {
+    "name": "Basavakalyan",
+    "type": "taluk",
+    "taluk": "Basavakalyan",
+    "district": "Bidar",
+    "lat": 17.87,
+    "lon": 76.95
+  },
+  {
+    "name": "Bhalki",
+    "type": "taluk",
+    "taluk": "Bhalki",
+    "district": "Bidar",
+    "lat": 18.04,
+    "lon": 77.22
+  },
+  {
+    "name": "Humnabad",
+    "type": "taluk",
+    "taluk": "Humnabad",
+    "district": "Bidar",
+    "lat": 17.77,
+    "lon": 77.13
+  },
+  {
+    "name": "Aurad",
+    "type": "taluk",
+    "taluk": "Aurad",
+    "district": "Bidar",
+    "lat": 18.25,
+    "lon": 77.43
+  },
+  {
+    "name": "Koppal",
+    "type": "city",
+    "taluk": "Koppal",
+    "district": "Koppal",
+    "lat": 15.3458,
+    "lon": 76.1544
+  },
+  {
+    "name": "Gangavathi",
+    "type": "taluk",
+    "taluk": "Gangavathi",
+    "district": "Koppal",
+    "lat": 15.43,
+    "lon": 76.53
+  },
+  {
+    "name": "Kushtagi",
+    "type": "taluk",
+    "taluk": "Kushtagi",
+    "district": "Koppal",
+    "lat": 15.76,
+    "lon": 76.2
+  },
+  {
+    "name": "Yelburga",
+    "type": "taluk",
+    "taluk": "Yelburga",
+    "district": "Koppal",
+    "lat": 15.63,
+    "lon": 75.98
+  },
+  {
+    "name": "Kanakagiri",
+    "type": "taluk",
+    "taluk": "Kanakagiri",
+    "district": "Koppal",
+    "lat": 15.57,
+    "lon": 76.42
+  },
+  {
+    "name": "Karatagi",
+    "type": "taluk",
+    "taluk": "Karatagi",
+    "district": "Koppal",
+    "lat": 15.54,
+    "lon": 76.69
+  },
+  {
+    "name": "Kukanoor",
+    "type": "taluk",
+    "taluk": "Kukanoor",
+    "district": "Koppal",
+    "lat": 15.42,
+    "lon": 75.98
+  },
+  {
+    "name": "Shivamogga",
+    "type": "city",
+    "taluk": "Shivamogga",
+    "district": "Shivamogga",
+    "lat": 13.9299,
+    "lon": 75.5681
+  },
+  {
+    "name": "Bhadravathi",
+    "type": "taluk",
+    "taluk": "Bhadravathi",
+    "district": "Shivamogga",
+    "lat": 13.84,
+    "lon": 75.7
+  },
+  {
+    "name": "Sagara",
+    "type": "taluk",
+    "taluk": "Sagara",
+    "district": "Shivamogga",
+    "lat": 14.16,
+    "lon": 75.03
+  },
+  {
+    "name": "Shikaripura",
+    "type": "taluk",
+    "taluk": "Shikaripura",
+    "district": "Shivamogga",
+    "lat": 14.27,
+    "lon": 75.35
+  },
+  {
+    "name": "Soraba",
+    "type": "taluk",
+    "taluk": "Soraba",
+    "district": "Shivamogga",
+    "lat": 14.38,
+    "lon": 75.09
+  },
+  {
+    "name": "Thirthahalli",
+    "type": "taluk",
+    "taluk": "Thirthahalli",
+    "district": "Shivamogga",
+    "lat": 13.7,
+    "lon": 75.24
+  },
+  {
+    "name": "Hosanagara",
+    "type": "taluk",
+    "taluk": "Hosanagara",
+    "district": "Shivamogga",
+    "lat": 13.92,
+    "lon": 75.07
+  },
+  {
+    "name": "Chitradurga",
+    "type": "city",
+    "taluk": "Chitradurga",
+    "district": "Chitradurga",
+    "lat": 14.2251,
+    "lon": 76.398
+  },
+  {
+    "name": "Challakere",
+    "type": "taluk",
+    "taluk": "Challakere",
+    "district": "Chitradurga",
+    "lat": 14.31,
+    "lon": 76.65
+  },
+  {
+    "name": "Hiriyur",
+    "type": "taluk",
+    "taluk": "Hiriyur",
+    "district": "Chitradurga",
+    "lat": 13.95,
+    "lon": 76.62
+  },
+  {
+    "name": "Holalkere",
+    "type": "taluk",
+    "taluk": "Holalkere",
+    "district": "Chitradurga",
+    "lat": 14.03,
+    "lon": 76.19
+  },
+  {
+    "name": "Hosadurga",
+    "type": "taluk",
+    "taluk": "Hosadurga",
+    "district": "Chitradurga",
+    "lat": 13.8,
+    "lon": 76.29
+  },
+  {
+    "name": "Molakalmuru",
+    "type": "taluk",
+    "taluk": "Molakalmuru",
+    "district": "Chitradurga",
+    "lat": 14.73,
+    "lon": 76.75
+  },
+  {
+    "name": "Davanagere",
+    "type": "city",
+    "taluk": "Davanagere",
+    "district": "Davanagere",
+    "lat": 14.4644,
+    "lon": 75.9218
+  },
+  {
+    "name": "Harihara",
+    "type": "taluk",
+    "taluk": "Harihara",
+    "district": "Davanagere",
+    "lat": 14.51,
+    "lon": 75.8
+  },
+  {
+    "name": "Channagiri",
+    "type": "taluk",
+    "taluk": "Channagiri",
+    "district": "Davanagere",
+    "lat": 14.03,
+    "lon": 75.93
+  },
+  {
+    "name": "Honnali",
+    "type": "taluk",
+    "taluk": "Honnali",
+    "district": "Davanagere",
+    "lat": 14.24,
+    "lon": 75.64
+  },
+  {
+    "name": "Jagalur",
+    "type": "taluk",
+    "taluk": "Jagalur",
+    "district": "Davanagere",
+    "lat": 14.53,
+    "lon": 76.35
+  },
+  {
+    "name": "Nyamathi",
+    "type": "taluk",
+    "taluk": "Nyamathi",
+    "district": "Davanagere",
+    "lat": 14.15,
+    "lon": 75.57
+  },
+  {
+    "name": "Mysuru",
+    "type": "city",
+    "taluk": "Mysuru",
+    "district": "Mysuru",
+    "lat": 12.2958,
+    "lon": 76.6394
+  },
+  {
+    "name": "Nanjangud",
+    "type": "taluk",
+    "taluk": "Nanjangud",
+    "district": "Mysuru",
+    "lat": 12.12,
+    "lon": 76.68
+  },
+  {
+    "name": "Hunsur",
+    "type": "taluk",
+    "taluk": "Hunsur",
+    "district": "Mysuru",
+    "lat": 12.31,
+    "lon": 76.29
+  },
+  {
+    "name": "Piriyapatna",
+    "type": "taluk",
+    "taluk": "Piriyapatna",
+    "district": "Mysuru",
+    "lat": 12.34,
+    "lon": 76.1
+  },
+  {
+    "name": "T. Narasipura",
+    "type": "taluk",
+    "taluk": "T. Narasipura",
+    "district": "Mysuru",
+    "lat": 12.21,
+    "lon": 76.9
+  },
+  {
+    "name": "Krishnarajanagara",
+    "type": "taluk",
+    "taluk": "Krishnarajanagara",
+    "district": "Mysuru",
+    "lat": 12.44,
+    "lon": 76.38
+  },
+  {
+    "name": "Heggadadevankote",
+    "type": "taluk",
+    "taluk": "Heggadadevankote",
+    "district": "Mysuru",
+    "lat": 12.09,
+    "lon": 76.33
+  },
+  {
+    "name": "Mandya",
+    "type": "city",
+    "taluk": "Mandya",
+    "district": "Mandya",
+    "lat": 12.5218,
+    "lon": 76.8951
+  },
+  {
+    "name": "Maddur",
+    "type": "taluk",
+    "taluk": "Maddur",
+    "district": "Mandya",
+    "lat": 12.58,
+    "lon": 77.04
+  },
+  {
+    "name": "Malavalli",
+    "type": "taluk",
+    "taluk": "Malavalli",
+    "district": "Mandya",
+    "lat": 12.38,
+    "lon": 77.06
+  },
+  {
+    "name": "Pandavapura",
+    "type": "taluk",
+    "taluk": "Pandavapura",
+    "district": "Mandya",
+    "lat": 12.49,
+    "lon": 76.67
+  },
+  {
+    "name": "Srirangapatna",
+    "type": "taluk",
+    "taluk": "Srirangapatna",
+    "district": "Mandya",
+    "lat": 12.42,
+    "lon": 76.69
+  },
+  {
+    "name": "Nagamangala",
+    "type": "taluk",
+    "taluk": "Nagamangala",
+    "district": "Mandya",
+    "lat": 12.82,
+    "lon": 76.76
+  },
+  {
+    "name": "Krishnarajpete",
+    "type": "taluk",
+    "taluk": "Krishnarajpete",
+    "district": "Mandya",
+    "lat": 12.66,
+    "lon": 76.49
+  },
+  {
+    "name": "Chamarajanagar",
+    "type": "city",
+    "taluk": "Chamarajanagar",
+    "district": "Chamarajanagar",
+    "lat": 11.9261,
+    "lon": 76.9437
+  },
+  {
+    "name": "Kollegala",
+    "type": "taluk",
+    "taluk": "Kollegala",
+    "district": "Chamarajanagar",
+    "lat": 12.15,
+    "lon": 77.11
+  },
+  {
+    "name": "Gundlupete",
+    "type": "taluk",
+    "taluk": "Gundlupete",
+    "district": "Chamarajanagar",
+    "lat": 11.8,
+    "lon": 76.69
+  },
+  {
+    "name": "Hanur",
+    "type": "taluk",
+    "taluk": "Hanur",
+    "district": "Chamarajanagar",
+    "lat": 12.08,
+    "lon": 77.3
+  },
+  {
+    "name": "Yelandur",
+    "type": "taluk",
+    "taluk": "Yelandur",
+    "district": "Chamarajanagar",
+    "lat": 12.06,
+    "lon": 77.03
+  },
+  {
+    "name": "Ramanagara",
+    "type": "city",
+    "taluk": "Ramanagara",
+    "district": "Ramanagara",
+    "lat": 12.7209,
+    "lon": 77.2799
+  },
+  {
+    "name": "Channapatna",
+    "type": "taluk",
+    "taluk": "Channapatna",
+    "district": "Ramanagara",
+    "lat": 12.65,
+    "lon": 77.2
+  },
+  {
+    "name": "Kanakapura",
+    "type": "taluk",
+    "taluk": "Kanakapura",
+    "district": "Ramanagara",
+    "lat": 12.55,
+    "lon": 77.42
+  },
+  {
+    "name": "Magadi",
+    "type": "taluk",
+    "taluk": "Magadi",
+    "district": "Ramanagara",
+    "lat": 12.96,
+    "lon": 77.23
+  },
+  {
+    "name": "Tumakuru",
+    "type": "city",
+    "taluk": "Tumakuru",
+    "district": "Tumakuru",
+    "lat": 13.3379,
+    "lon": 77.101
+  },
+  {
+    "name": "Tiptur",
+    "type": "taluk",
+    "taluk": "Tiptur",
+    "district": "Tumakuru",
+    "lat": 13.26,
+    "lon": 76.48
+  },
+  {
+    "name": "Sira",
+    "type": "taluk",
+    "taluk": "Sira",
+    "district": "Tumakuru",
+    "lat": 13.74,
+    "lon": 76.9
+  },
+  {
+    "name": "Madhugiri",
+    "type": "taluk",
+    "taluk": "Madhugiri",
+    "district": "Tumakuru",
+    "lat": 13.66,
+    "lon": 77.21
+  },
+  {
+    "name": "Kunigal",
+    "type": "taluk",
+    "taluk": "Kunigal",
+    "district": "Tumakuru",
+    "lat": 13.02,
+    "lon": 77.03
+  },
+  {
+    "name": "Pavagada",
+    "type": "taluk",
+    "taluk": "Pavagada",
+    "district": "Tumakuru",
+    "lat": 14.1,
+    "lon": 77.28
+  },
+  {
+    "name": "Gubbi",
+    "type": "taluk",
+    "taluk": "Gubbi",
+    "district": "Tumakuru",
+    "lat": 13.31,
+    "lon": 76.94
+  },
+  {
+    "name": "Koratagere",
+    "type": "taluk",
+    "taluk": "Koratagere",
+    "district": "Tumakuru",
+    "lat": 13.52,
+    "lon": 77.24
+  },
+  {
+    "name": "Turuvekere",
+    "type": "taluk",
+    "taluk": "Turuvekere",
+    "district": "Tumakuru",
+    "lat": 13.16,
+    "lon": 76.67
+  },
+  {
+    "name": "Chikkanayakanahalli",
+    "type": "taluk",
+    "taluk": "Chikkanayakanahalli",
+    "district": "Tumakuru",
+    "lat": 13.42,
+    "lon": 76.62
+  },
+  {
+    "name": "Chikkamagaluru",
+    "type": "city",
+    "taluk": "Chikkamagaluru",
+    "district": "Chikkamagaluru",
+    "lat": 13.3161,
+    "lon": 75.772
+  },
+  {
+    "name": "Kadur",
+    "type": "taluk",
+    "taluk": "Kadur",
+    "district": "Chikkamagaluru",
+    "lat": 13.55,
+    "lon": 76.01
+  },
+  {
+    "name": "Tarikere",
+    "type": "taluk",
+    "taluk": "Tarikere",
+    "district": "Chikkamagaluru",
+    "lat": 13.71,
+    "lon": 75.81
+  },
+  {
+    "name": "Mudigere",
+    "type": "taluk",
+    "taluk": "Mudigere",
+    "district": "Chikkamagaluru",
+    "lat": 13.14,
+    "lon": 75.64
+  },
+  {
+    "name": "Koppa",
+    "type": "taluk",
+    "taluk": "Koppa",
+    "district": "Chikkamagaluru",
+    "lat": 13.53,
+    "lon": 75.36
+  },
+  {
+    "name": "Sringeri",
+    "type": "taluk",
+    "taluk": "Sringeri",
+    "district": "Chikkamagaluru",
+    "lat": 13.42,
+    "lon": 75.25
+  },
+  {
+    "name": "Madikeri",
+    "type": "city",
+    "taluk": "Madikeri",
+    "district": "Kodagu",
+    "lat": 12.4244,
+    "lon": 75.7382
+  },
+  {
+    "name": "Somwarpet",
+    "type": "taluk",
+    "taluk": "Somwarpet",
+    "district": "Kodagu",
+    "lat": 12.6,
+    "lon": 75.87
+  },
+  {
+    "name": "Virajpet",
+    "type": "taluk",
+    "taluk": "Virajpet",
+    "district": "Kodagu",
+    "lat": 12.2,
+    "lon": 75.8
+  },
+  {
+    "name": "Kushalnagar",
+    "type": "taluk",
+    "taluk": "Kushalnagar",
+    "district": "Kodagu",
+    "lat": 12.46,
+    "lon": 75.96
+  },
+  {
+    "name": "Karwar",
+    "type": "city",
+    "taluk": "Karwar",
+    "district": "Uttara Kannada",
+    "lat": 14.8136,
+    "lon": 74.1298
+  },
+  {
+    "name": "Sirsi",
+    "type": "taluk",
+    "taluk": "Sirsi",
+    "district": "Uttara Kannada",
+    "lat": 14.62,
+    "lon": 74.85
+  },
+  {
+    "name": "Kumta",
+    "type": "taluk",
+    "taluk": "Kumta",
+    "district": "Uttara Kannada",
+    "lat": 14.43,
+    "lon": 74.4
+  },
+  {
+    "name": "Bhatkal",
+    "type": "taluk",
+    "taluk": "Bhatkal",
+    "district": "Uttara Kannada",
+    "lat": 13.98,
+    "lon": 74.55
+  },
+  {
+    "name": "Honnavar",
+    "type": "taluk",
+    "taluk": "Honnavar",
+    "district": "Uttara Kannada",
+    "lat": 14.28,
+    "lon": 74.45
+  },
+  {
+    "name": "Ankola",
+    "type": "taluk",
+    "taluk": "Ankola",
+    "district": "Uttara Kannada",
+    "lat": 14.66,
+    "lon": 74.3
+  },
+  {
+    "name": "Dandeli",
+    "type": "taluk",
+    "taluk": "Dandeli",
+    "district": "Uttara Kannada",
+    "lat": 15.24,
+    "lon": 74.62
+  },
+  {
+    "name": "Haliyal",
+    "type": "taluk",
+    "taluk": "Haliyal",
+    "district": "Uttara Kannada",
+    "lat": 15.33,
+    "lon": 74.76
+  },
+  {
+    "name": "Yellapur",
+    "type": "taluk",
+    "taluk": "Yellapur",
+    "district": "Uttara Kannada",
+    "lat": 14.96,
+    "lon": 74.71
+  },
+  {
+    "name": "Siddapur",
+    "type": "taluk",
+    "taluk": "Siddapur",
+    "district": "Uttara Kannada",
+    "lat": 14.34,
+    "lon": 74.9
+  },
+  {
+    "name": "Mundgod",
+    "type": "taluk",
+    "taluk": "Mundgod",
+    "district": "Uttara Kannada",
+    "lat": 14.97,
+    "lon": 75.03
+  },
+  {
+    "name": "Joida",
+    "type": "taluk",
+    "taluk": "Joida",
+    "district": "Uttara Kannada",
+    "lat": 15.15,
+    "lon": 74.48
+  },
+  {
+    "name": "Kaladgi",
+    "type": "village",
+    "taluk": "Bagalkot",
+    "district": "Bagalkote",
+    "lat": 16.205,
+    "lon": 75.495
+  }
+]

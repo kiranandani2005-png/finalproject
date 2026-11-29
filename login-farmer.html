@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farmer Login | Smart Agriculture</title>
+  <meta name="description" content="Access the Smart Agriculture Farmer Portal. Manage crops, diagnose plant diseases with AI, check weather forecasts, and trade directly in the verified agri marketplace.">
+  <link rel="canonical" href="/farmer-login">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="/farmer-login">
+  <meta property="og:title" content="Farmer Login | Smart Agriculture Platform">
+  <meta property="og:description" content="Empowering farmers with AI crop advisory, real-time disease diagnosis, verified marketplace, and weather insights.">
+  <meta property="og:image" content="/images/og-preview.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Farmer Login | Smart Agriculture Platform">
+  <meta name="twitter:description" content="Empowering farmers with AI crop advisory, real-time disease diagnosis, verified marketplace, and weather insights.">
+  <meta name="twitter:image" content="/images/og-preview.png">
+
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="stylesheet" href="css/cookie-consent.css?v=1">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="auth-page-body theme-farmer">
+  <!-- Ambient Floating Background Blobs -->
+  <div class="auth-bg-decor" aria-hidden="true">
+    <div class="auth-bg-blob auth-bg-blob-1"></div>
+    <div class="auth-bg-blob auth-bg-blob-2"></div>
+  </div>
+
+  <div class="auth-perspective-wrap">
+    <div class="auth-container theme-farmer" data-tilt>
+      <!-- Left Visual Panel -->
+      <div class="auth-visual">
+        <a href="/farmer-login" class="brand" title="Smart Agriculture Farmer Portal">
+          <i class="fa-solid fa-leaf"></i> <span>Smart Agriculture</span>
+        </a>
+
+        <div class="visual-content">
+          <div class="visual-tag">
+            <i class="fa-solid fa-seedling"></i> Farmer Citizen Portal
+          </div>
+          <h1>Empowering Your Farm Every Season 🌾</h1>
+          <p>Sign in to access your personal crop advisories, scan leaf diseases with AI, monitor live Mandi wholesale rates, and sell your harvest directly without middlemen.</p>
+
+          <div class="visual-points">
+            <span><i class="fa-solid fa-check"></i> Precision crop setup &amp; growth tracking</span>
+            <span><i class="fa-solid fa-check"></i> PlantVillage AI leaf disease diagnostics</span>
+            <span><i class="fa-solid fa-check"></i> 100% direct verified marketplace &amp; fair pricing</span>
+            <span><i class="fa-solid fa-check"></i> Real-time rainfall &amp; pest risk alerts</span>
+          </div>
+        </div>
+
+        <p class="visual-quote">"The farmer is the foundation upon which civil society flourishes."</p>
+      </div>
+
+      <!-- Right Form Panel -->
+      <div class="auth-form-panel">
+        <div class="role-badge"><i class="fa-solid fa-tractor"></i> Farmer Portal</div>
+        <h2>Farmer Login</h2>
+        <p class="sub">Enter your registered email or phone number to open your farm dashboard</p>
+
+
+        <div id="alertBox" class="alert"></div>
+
+        <form id="loginForm" novalidate>
+          <div class="input-group" id="group-email">
+            <label for="email">10-Digit Mobile Number or Email</label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-user"></i>
+              <input type="text" id="email" placeholder="10-digit mobile (e.g. 9876543210) or email" autocomplete="username" required>
+              <span class="error-msg">Please enter your 10-digit mobile number or registered email</span>
+            </div>
+          </div>
+
+          <div class="input-group" id="group-password">
+            <label for="password">Account Password</label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-lock"></i>
+              <input type="password" id="password" placeholder="Enter your password (6–20 characters)" autocomplete="current-password" maxlength="20" required>
+              <i class="fa-solid fa-eye toggle-pass" id="togglePass" title="Toggle password visibility"></i>
+              <span class="error-msg">Password must be 6–20 characters with uppercase, lowercase, number & special character</span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label class="remember">
+              <input type="checkbox" id="remember">
+              <span>Remember this device</span>
+            </label>
+            <a href="#" class="link" onclick="alert('Please contact your district agriculture officer or reset via OTP.')">Forgot Password?</a>
+          </div>
+
+          <button type="submit" class="btn-primary" id="btnLogin">
+            <i class="fa-solid fa-right-to-bracket"></i>
+            <span>Sign In to Farm Dashboard</span>
+          </button>
+        </form>
+
+        <p class="auth-footer">
+          New farmer? <a href="register.html" class="link">Create a free Farmer Account</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/api.js?v=6"></script>
+  <script src="js/auth.js?v=6"></script>
+  <script src="js/tilt-effects.js"></script>
+  <script src="js/page-transitions.js"></script>
+  <script src="js/cookie-consent.js?v=1"></script>
+  <script>
+    initLogin("farmer");
+  </script>
+
+  <!-- Floating WhatsApp Support Button -->
+  <a href="https://wa.me/919380448143?text=Hello%20Smart%20Agriculture%20Support%2C%20I%20need%20assistance."
+     class="whatsapp-float" onclick="window.open('https://wa.me/919380448143?text=' + encodeURIComponent('Hello Smart Agriculture Support, I need assistance.'), '_blank'); return false;"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Contact Smart Agriculture Support on WhatsApp"
+     title="Chat with Agri Support on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="whatsapp-float-text">Need Help? Chat with Us</span>
+  </a>
+</body>
+</html>

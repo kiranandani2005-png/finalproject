@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Smart Agriculture</title>
+  <meta name="description" content="Register as a farmer or agricultural officer on Smart Agriculture. Free access to AI crop advisory, crop disease diagnosis, and direct marketplace.">
+  <link rel="canonical" href="/register.html">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="/register.html">
+  <meta property="og:title" content="Join Smart Agriculture Platform">
+  <meta property="og:description" content="Free registration for farmers. Connect with agricultural officers and trade directly with verified buyers.">
+  <meta property="og:image" content="/images/og-preview.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Join Smart Agriculture Platform">
+  <meta name="twitter:description" content="Free registration for farmers. Connect with agricultural officers and trade directly with verified buyers.">
+  <meta name="twitter:image" content="/images/og-preview.png">
+
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="stylesheet" href="css/cookie-consent.css?v=1">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="auth-page-body theme-farmer">
+  <!-- Ambient Floating Background Blobs -->
+  <div class="auth-bg-decor" aria-hidden="true">
+    <div class="auth-bg-blob auth-bg-blob-1"></div>
+    <div class="auth-bg-blob auth-bg-blob-2"></div>
+  </div>
+
+  <div class="auth-perspective-wrap">
+    <div class="auth-container theme-farmer theme-register" data-tilt>
+      <!-- Left Visual Panel -->
+      <div class="auth-visual">
+        <a href="/farmer-login" class="brand" title="Smart Agriculture Farmer Portal">
+          <i class="fa-solid fa-leaf"></i> <span>Smart Agriculture</span>
+        </a>
+
+        <div class="visual-content">
+          <div class="visual-tag">
+            <i class="fa-solid fa-seedling"></i> Farmer Registration
+          </div>
+          <h1>Join the Green Agritech Revolution 🌱</h1>
+          <p>Create your verified account in minutes and step into a modern digital farming ecosystem with artificial intelligence tools, fair farmgate trade, and direct expert guidance.</p>
+
+          <div class="visual-points">
+            <span><i class="fa-solid fa-check"></i> 100% Free registration for all Indian cultivators</span>
+            <span><i class="fa-solid fa-check"></i> Instant access to PlantVillage AI disease scanner</span>
+            <span><i class="fa-solid fa-check"></i> Direct seed, fertilizer &amp; crop marketplace</span>
+            <span><i class="fa-solid fa-check"></i> Official state government agronomy support</span>
+          </div>
+        </div>
+
+        <p class="visual-quote">"Grow smart, cultivate with science, and harvest prosperity."</p>
+      </div>
+
+      <!-- Right Form Panel -->
+      <div class="auth-form-panel">
+        <div class="role-badge"><i class="fa-solid fa-user-plus"></i> New Account</div>
+        <h2>Create Account</h2>
+        <p class="sub">Fill in your agricultural details to get started</p>
+
+        <div id="alertBox" class="alert"></div>
+
+        <form id="registerForm" novalidate>
+          <div class="input-group full" id="group-role">
+            <label>I am registering as</label>
+            <div class="role-select">
+              <div class="role-option active" data-role="farmer">
+                <i class="fa-solid fa-tractor"></i>
+                <span>Farmer</span>
+                <small>Manage my farm &amp; crops</small>
+              </div>
+              <div class="role-option" data-role="officer" style="opacity:.55;cursor:not-allowed" title="Officer accounts are created only by the Admin">
+                <i class="fa-solid fa-landmark"></i>
+                <span>Officer</span>
+                <small>Created only by Admin — contact department</small>
+              </div>
+            </div>
+            <span class="error-msg">Please select a role</span>
+          </div>
+
+          <div class="form-grid">
+            <div class="input-group" id="group-fullname">
+              <label for="fullname">Full Name *</label>
+              <div class="input-wrapper">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" id="fullname" placeholder="Ramesh Kumar" required>
+                <span class="error-msg">Please enter your full name</span>
+              </div>
+            </div>
+
+            <div class="input-group" id="group-phone">
+              <label for="phone">Mobile Number *</label>
+              <div class="input-wrapper">
+                <i class="fa-solid fa-phone"></i>
+                <input type="tel" id="phone" placeholder="9876543210" maxlength="10" required>
+                <span class="error-msg">Enter a valid 10-digit mobile number</span>
+              </div>
+            </div>
+
+            <div class="input-group full" id="group-email">
+              <label for="email">Email Address *</label>
+              <div class="input-wrapper">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" id="email" placeholder="you@example.com" required>
+                <span class="error-msg">Please enter a valid email address</span>
+              </div>
+            </div>
+
+            <div class="input-group" id="group-password">
+              <label for="password">Password *</label>
+              <div class="input-wrapper">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="password" placeholder="6–20 characters (A-Z, a-z, 0-9, @#$)" maxlength="20" required>
+                <i class="fa-solid fa-eye toggle-pass" id="togglePass" title="Toggle password visibility"></i>
+                <span class="error-msg">6–20 characters with uppercase, lowercase, number & special character</span>
+              </div>
+            </div>
+
+            <div class="input-group" id="group-confirm">
+              <label for="confirmPassword">Confirm Password *</label>
+              <div class="input-wrapper">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="confirmPassword" placeholder="Re-enter password" maxlength="20" required>
+                <i class="fa-solid fa-eye toggle-pass" id="toggleConfirmPass" title="Toggle password visibility"></i>
+                <span class="error-msg">Passwords do not match</span>
+              </div>
+            </div>
+
+            <div class="input-group full" id="group-location">
+              <label for="location">Village / Taluk / District * <small style="color:var(--muted)">(Karnataka &amp; Pan-India)</small></label>
+              <div class="input-wrapper">
+                <i class="fa-solid fa-location-dot"></i>
+                <input type="text" id="location" placeholder="e.g., Handigund, Raibag, Belagavi" required autocomplete="off">
+              </div>
+            </div>
+          </div>
+
+          <div style="font-size:0.78rem;color:var(--muted);margin:8px 0 14px;line-height:1.45;background:#f8fafc;padding:10px 12px;border-radius:10px;border:1px solid #e2e8f0;">
+            <i class="fa-solid fa-shield-halved" style="color:var(--farmer);"></i> Under the DPDP Act 2023, your personal data is protected and processed solely for authentication, farm advisory, and marketplace transactions.
+          </div>
+
+          <label class="terms-check" id="group-terms" style="display:flex;align-items:flex-start;gap:10px;cursor:pointer;">
+            <input type="checkbox" id="terms" style="margin-top:3px;accent-color:var(--farmer);cursor:pointer;" required>
+            <span style="font-size:0.84rem;color:var(--text-secondary);">I agree to the <a href="terms-conditions" target="_blank" class="link">Terms &amp; Conditions</a> and <a href="privacy-policy" target="_blank" class="link">Privacy Policy</a></span>
+          </label>
+
+          <button type="submit" class="btn-primary" id="btnRegister">
+            <i class="fa-solid fa-user-plus"></i>
+            <span>Complete Farmer Registration</span>
+          </button>
+        </form>
+
+        <p class="auth-footer">
+          Already registered? <a href="farmer-login" class="link">Login here</a><br>
+          <span style="display:inline-block;margin-top:14px;font-size:0.80rem;color:var(--muted)">
+            <a href="privacy-policy" class="link">Privacy Policy</a> &bull;
+            <a href="terms-conditions" class="link">Terms of Use</a> &bull;
+            <a href="refund-policy" class="link">Refunds</a> &bull;
+            <a href="contact-legal" class="link">Grievance Desk</a>
+          </span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/api.js?v=6"></script>
+  <script src="js/auth.js?v=6"></script>
+  <script src="js/tilt-effects.js"></script>
+  <script src="js/page-transitions.js"></script>
+  <script src="js/cookie-consent.js?v=1"></script>
+  <script src="js/places-search.js?v=1"></script>
+  <script>initRegister();</script>
+
+  <!-- Floating WhatsApp Support Button -->
+  <a href="https://wa.me/919380448143?text=Hello%20Smart%20Agriculture%20Support%2C%20I%20need%20assistance."
+     class="whatsapp-float" onclick="window.open('https://wa.me/919380448143?text=' + encodeURIComponent('Hello Smart Agriculture Support, I need assistance.'), '_blank'); return false;"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Contact Smart Agriculture Support on WhatsApp"
+     title="Chat with Agri Support on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="whatsapp-float-text">Need Help? Chat with Us</span>
+  </a>
+</body>
+</html>

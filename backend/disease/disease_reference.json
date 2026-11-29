@@ -1,0 +1,314 @@
+{
+  "Apple___Apple_scab": {
+    "crop": "Apple",
+    "condition": "Apple Scab",
+    "scientific_name": "Venturia inaequalis (Fungus)",
+    "is_healthy": false,
+    "symptoms": "Olive-green to black velvety spots on leaves and scabby lesions on fruit.",
+    "treatment": "Apply copper-based fungicides or Mancozeb at green-tip stage; prune infected twigs."
+  },
+  "Apple___Black_rot": {
+    "crop": "Apple",
+    "condition": "Black Rot",
+    "scientific_name": "Botryosphaeria obtusa (Fungus)",
+    "is_healthy": false,
+    "symptoms": "Circular brown leaf spots (frog-eye leaf spot) and black rotting fruit.",
+    "treatment": "Prune dead wood and mummified fruit; apply captan or thiophanate-methyl fungicides."
+  },
+  "Apple___Cedar_apple_rust": {
+    "crop": "Apple",
+    "condition": "Cedar Apple Rust",
+    "scientific_name": "Gymnosporangium juniperi-virginianae",
+    "is_healthy": false,
+    "symptoms": "Yellow-orange spots on upper leaf surface with tube-like spore structures beneath.",
+    "treatment": "Remove nearby red cedar trees; apply myclobutanil or copper fungicides."
+  },
+  "Apple___healthy": {
+    "crop": "Apple",
+    "condition": "Healthy",
+    "scientific_name": "N/A",
+    "is_healthy": true,
+    "symptoms": "Leaves are vibrant green with clean surfaces and normal vigor.",
+    "treatment": "Continue balanced fertilization, proper pruning, and routine monitoring."
+  },
+  "Blueberry___healthy": {
+    "crop": "Blueberry",
+    "condition": "Healthy",
+    "scientific_name": "N/A",
+    "is_healthy": true,
+    "symptoms": "Healthy foliage without leaf spots, chlorosis, or wilting.",
+    "treatment": "Maintain acidic soil pH (4.5-5.5) and regular drip irrigation."
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "crop": "Cherry",
+    "condition": "Powdery Mildew",
+    "scientific_name": "Podosphaera clandestina (Fungus)",
+    "is_healthy": false,
+    "symptoms": "White powdery fungal growth on leaves and young shoots causing leaf curling.",
+    "treatment": "Apply sulfur spray or potassium bicarbonate; prune canopy for air circulation."
+  },
+  "Cherry_(including_sour)___healthy": {
+    "crop": "Cherry",
+    "condition": "Healthy",
+    "scientific_name": "N/A",
+    "is_healthy": true,
+    "symptoms": "Dark green, smooth leaves with intact leaf margins.",
+    "treatment": "Ensure adequate sunlight, balanced watering, and seasonal pruning."
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "crop": "Corn (Maize)",
+    "condition": "Gray Leaf Spot",
+    "scientific_name": "Cercospora zeae-maydis (Fungus)",
+    "is_healthy": false,
+    "symptoms": "Rectangular gray-to-tan lesions restricted by leaf veins.",
+    "treatment": "Rotate crops; plant resistant corn hybrids; apply strobilurin fungicides."
+  },
+  "Corn_(maize)___Common_rust_": {
+    "crop": "Corn (Maize)",
+    "condition": "Common Rust",
+    "scientific_name": "Puccinia sorghi (Fungus)",
+    "is_healthy": false,
+    "symptoms": "Oval to elongated powdery reddish-brown pustules on both leaf surfaces.",
+    "treatment": "Plant rust-resistant hybrids; apply foliar fungicides if severe before tasseling."
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "crop": "Corn (Maize)",
+    "condition": "Northern Leaf Blight",
+    "scientific_name": "Exserohilum turcicum (Fungus)",
+    "is_healthy": false,
+    "symptoms": "Large long elliptical grayish-green or tan lesions on leaves.",
+    "treatment": "Use resistant crop varieties, crop rotation, and foliar fungicide application."
+  },
+  "Corn_(maize)___healthy": {
+    "crop": "Corn (Maize)",
+    "condition": "Healthy",
+    "scientific_name": "N/A",
+    "is_healthy": true,
+    "symptoms": "Vibrant green stalks and broad clean leaves with no discoloration.",
+    "treatment": "Maintain nitrogen management, weed control, and optimal planting density."
+  },
+  "Grape___Black_rot": {
+    "crop": "Grape",
+    "condition": "Black Rot",
+    "scientific_name": "Guignardia bidwellii (Fungus)",
+    "is_healthy": false,
+    "symptoms": "Small brown leaf spots and black shriveled mummy berries.",
+    "treatment": "Apply mancozeb or ziram fungicides from bud break through bloom."
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "crop": "Grape",
+    "condition": "Esca (Black Measles)",
+    "scientific_name": "Phaeoacremonium aleophilum (Fungus)",
+    "is_healthy": false,
+    "symptoms": "Tiger-stripe yellowing on leaves and dark spots on grape berries.",
+    "treatment": "Prune infected vines during dormant season; destroy infected wood."
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "crop": "Grape",
+    "condition": "Leaf Blight",
+    "scientific_name": "Pseudocercospora vitis (Fungus)",
+    "is_healthy": false,
+    "symptoms": "Irregular reddish-brown leaf spots with dark borders leading to defoliation.",
+    "treatment": "Apply copper oxychloride or carbendazim fungicide."
+  },
+  "Grape___healthy": {
+    "crop": "Grape",
+    "condition": "Healthy",
+    "scientific_name": "N/A",
+    "is_healthy": true,
+    "symptoms": "Lush green grape leaves with uniform texture and healthy vines.",
+    "treatment": "Maintain trellis support, balanced fertilization, and good airflow."
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "crop": "Orange",
+    "condition": "Citrus Greening (HLB)",
+    "scientific_name": "Candidatus Liberibacter asiaticus (Bacteria)",
+    "is_healthy": false,
+    "symptoms": "Asymmetrical yellow mottling on leaves, small bitter misshapen green fruit.",
+    "treatment": "Control Asian citrus psyllid vector; remove severely infected trees."
+  },
+  "Peach___Bacterial_spot": {
+    "crop": "Peach",
+    "condition": "Bacterial Spot",
+    "scientific_name": "Xanthomonas arboricola pv. pruni",
+    "is_healthy": false,
+    "symptoms": "Small purple-black angular spots on leaves that drop out creating shot-hole effect.",
+    "treatment": "Apply copper bactericides during dormancy; plant resistant cultivars."
+  },
+  "Peach___healthy": {
+    "crop": "Peach",
+    "condition": "Healthy",
+    "scientific_name": "N/A",
+    "is_healthy": true,
+    "symptoms": "Smooth green leaves without spots, shot-holes, or curling.",
+    "treatment": "Provide full sun, well-draining soil, and routine orchard sanitation."
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "crop": "Pepper (Bell)",
+    "condition": "Bacterial Spot",
+    "scientific_name": "Xanthomonas euvesicatoria (Bacteria)",
+    "is_healthy": false,
+    "symptoms": "Water-soaked dark lesions on leaves that turn brown and necrotic.",
+    "treatment": "Use certified disease-free seeds; apply copper hydroxide mixed with mancozeb."
+  },
+  "Pepper,_bell___healthy": {
+    "crop": "Pepper (Bell)",
+    "condition": "Healthy",
+    "scientific_name": "N/A",
+    "is_healthy": true,
+    "symptoms": "Dark green erect foliage and sturdy stems with clean leaf surfaces.",
+    "treatment": "Maintain regular watering schedule and balanced NPK fertilizer."
+  },
+  "Potato___Early_blight": {
+    "crop": "Potato",
+    "condition": "Early Blight",
+    "scientific_name": "Alternaria solani (Fungus)",
+    "is_healthy": false,
+    "symptoms": "Concentric ring ('target-board') dark brown spots on older lower leaves.",
+    "treatment": "Apply chlorothalonil or Mancozeb fungicide; practice 3-year crop rotation."
+  },
+  "Potato___Late_blight": {
+    "crop": "Potato",
+    "condition": "Late Blight",
+    "scientific_name": "Phytophthora infestans (Oomycete)",
+    "is_healthy": false,
+    "symptoms": "Large dark water-soaked leaf lesions with white mold on underside in humid conditions.",
+    "treatment": "Spray systemic fungicides like metalaxyl or cymoxanil immediately; destroy infected plants."
+  },
+  "Potato___healthy": {
+    "crop": "Potato",
+    "condition": "Healthy",
+    "scientific_name": "N/A",
+    "is_healthy": true,
+    "symptoms": "Robust green canopy with uniform leaf structure.",
+    "treatment": "Ensure good hilling, proper spacing, and avoid overhead irrigation."
+  },
+  "Raspberry___healthy": {
+    "crop": "Raspberry",
+    "condition": "Healthy",
+    "scientific_name": "N/A",
+    "is_healthy": true,
+    "symptoms": "Vibrant compound green leaves without discoloration or cane blights.",
+    "treatment": "Prune old fruiting canes post-harvest; ensure well-drained soil."
+  },
+  "Soybean___healthy": {
+    "crop": "Soybean",
+    "condition": "Healthy",
+    "scientific_name": "N/A",
+    "is_healthy": true,
+    "symptoms": "Clean trifoliate green leaves with no pustules or chlorosis.",
+    "treatment": "Use crop rotation and certified high-quality seed inoculants."
+  },
+  "Squash___Powdery_mildew": {
+    "crop": "Squash",
+    "condition": "Powdery Mildew",
+    "scientific_name": "Podosphaera xanthii (Fungus)",
+    "is_healthy": false,
+    "symptoms": "White powdery spots covering upper and lower leaf surfaces.",
+    "treatment": "Spray neem oil, potassium bicarbonate, or sulfur-based fungicides."
+  },
+  "Strawberry___Leaf_scorch": {
+    "crop": "Strawberry",
+    "condition": "Leaf Scorch",
+    "scientific_name": "Diplocarpon earlianum (Fungus)",
+    "is_healthy": false,
+    "symptoms": "Purplish spots on upper leaf surface that enlarge and turn dark brown.",
+    "treatment": "Prune old infected leaves; apply copper or thiram fungicides after harvest."
+  },
+  "Strawberry___healthy": {
+    "crop": "Strawberry",
+    "condition": "Healthy",
+    "scientific_name": "N/A",
+    "is_healthy": true,
+    "symptoms": "Lush green runners and foliage with no dark lesions or scorch.",
+    "treatment": "Mulch with clean straw; ensure good drainage and weed control."
+  },
+  "Tomato___Bacterial_spot": {
+    "crop": "Tomato",
+    "condition": "Bacterial Spot",
+    "scientific_name": "Xanthomonas perforans (Bacteria)",
+    "is_healthy": false,
+    "symptoms": "Small dark water-soaked leaf spots with yellow halos; scab-like spots on fruit.",
+    "treatment": "Apply copper-based bactericides combined with Mancozeb."
+  },
+  "Tomato___Early_blight": {
+    "crop": "Tomato",
+    "condition": "Early Blight",
+    "scientific_name": "Alternaria solani (Fungus)",
+    "is_healthy": false,
+    "symptoms": "Target-shaped brown lesions with yellow halos on lower leaves.",
+    "treatment": "Apply copper fungicide or chlorothalonil; remove lower affected leaves."
+  },
+  "Tomato___Late_blight": {
+    "crop": "Tomato",
+    "condition": "Late Blight",
+    "scientific_name": "Phytophthora infestans (Oomycete)",
+    "is_healthy": false,
+    "symptoms": "Large dark brown greasy-looking water-soaked leaf spots; white mold under leaf.",
+    "treatment": "Spray systemic fungicides (cymoxanil/mancozeb); remove infected foliage instantly."
+  },
+  "Tomato___Leaf_Mold": {
+    "crop": "Tomato",
+    "condition": "Leaf Mold",
+    "scientific_name": "Passalora fulva (Fungus)",
+    "is_healthy": false,
+    "symptoms": "Pale yellow leaf spots on upper surface with olive-green velvety mold underneath.",
+    "treatment": "Improve greenhouse ventilation; lower humidity; apply copper fungicide."
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "crop": "Tomato",
+    "condition": "Septoria Leaf Spot",
+    "scientific_name": "Septoria lycopersici (Fungus)",
+    "is_healthy": false,
+    "symptoms": "Numerous small round gray spots with dark borders and tiny black specks.",
+    "treatment": "Remove affected lower leaves; apply chlorothalonil or copper fungicide."
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "crop": "Tomato",
+    "condition": "Two-Spotted Spider Mite",
+    "scientific_name": "Tetranychus urticae (Mite)",
+    "is_healthy": false,
+    "symptoms": "Yellow stippling/speckling on leaves with fine webbing on undersides.",
+    "treatment": "Spray insecticidal soap or neem oil; encourage predatory mites."
+  },
+  "Tomato___Target_Spot": {
+    "crop": "Tomato",
+    "condition": "Target Spot",
+    "scientific_name": "Corynespora cassiicola (Fungus)",
+    "is_healthy": false,
+    "symptoms": "Target-like brown leaf spots with light centers and dark concentric rings.",
+    "treatment": "Apply fungicides like azoxystrobin or chlorothalonil; improve spacing."
+  },
+  "Tomato___Tomato_Spotted_Wilt_Virus": {
+    "crop": "Tomato",
+    "condition": "Tomato Spotted Wilt Virus",
+    "scientific_name": "Tospovirus (TSWV)",
+    "is_healthy": false,
+    "symptoms": "Bronzing of young leaves, dark spots, ring spots on fruit, severe stunting.",
+    "treatment": "Control thrips vector with sticky traps/insecticides; remove infected plants."
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "crop": "Tomato",
+    "condition": "Tomato Yellow Leaf Curl Virus",
+    "scientific_name": "Begomovirus (TYLCV)",
+    "is_healthy": false,
+    "symptoms": "Upward leaf curling, yellowing leaf margins, smaller leaves, flower drop.",
+    "treatment": "Control whitefly vector using neem oil or insecticidal net; destroy infected plants."
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "crop": "Tomato",
+    "condition": "Tomato Mosaic Virus",
+    "scientific_name": "Tobamovirus (ToMV)",
+    "is_healthy": false,
+    "symptoms": "Mottled dark and light green mosaic pattern on leaves, leaf distortion.",
+    "treatment": "Sanitize tools with 10% bleach; wash hands before handling plants; destroy infected plants."
+  },
+  "Tomato___healthy": {
+    "crop": "Tomato",
+    "condition": "Healthy",
+    "scientific_name": "N/A",
+    "is_healthy": true,
+    "symptoms": "Vibrant green leaves and sturdy growth without spots, curling, or chlorosis.",
+    "treatment": "Provide consistent watering, stake plants, and maintain balanced nutrition."
+  }
+}

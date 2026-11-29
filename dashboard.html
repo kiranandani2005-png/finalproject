@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redirecting... | Smart Agriculture</title>
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+</head>
+<body>
+  <p style="font-family:sans-serif;padding:40px">Redirecting to your dashboard...</p>
+  <script>
+    (function () {
+      try {
+        var u = JSON.parse(sessionStorage.getItem("sa_user") || "null");
+        var role = u && u.role ? u.role : "farmer";
+        window.location.href = "dashboard-" + role + ".html";
+      } catch (e) { window.location.href = "farmer-login"; }
+    })();
+  </script>
+</body>
+</html>

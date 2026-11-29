@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Officer Login | Smart Agriculture</title>
+  <meta name="description" content="Authorized Agricultural Officer portal for Smart Agriculture. Review farmer profiles, approve advisories, verify field data and monitor regional agriculture health.">
+  <link rel="canonical" href="/officer-login">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="/officer-login">
+  <meta property="og:title" content="Agriculture Officer Portal | Smart Agriculture">
+  <meta property="og:description" content="Government officer portal for verifying farmer accounts, disease outbreaks, and agricultural advisory review.">
+  <meta property="og:image" content="/images/og-preview.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Agriculture Officer Portal | Smart Agriculture">
+  <meta name="twitter:description" content="Government officer portal for verifying farmer accounts, disease outbreaks, and agricultural advisory review.">
+  <meta name="twitter:image" content="/images/og-preview.png">
+
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="stylesheet" href="css/cookie-consent.css?v=1">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="auth-page-body theme-officer">
+  <!-- Ambient Floating Background Blobs -->
+  <div class="auth-bg-decor" aria-hidden="true">
+    <div class="auth-bg-blob auth-bg-blob-1"></div>
+    <div class="auth-bg-blob auth-bg-blob-2"></div>
+  </div>
+
+  <div class="auth-perspective-wrap">
+    <div class="auth-container theme-officer" data-tilt>
+      <!-- Left Visual Panel -->
+      <div class="auth-visual">
+        <a href="/officer-login" class="brand" title="Smart Agriculture Officer Portal">
+          <i class="fa-solid fa-leaf"></i> <span>Smart Agriculture</span>
+        </a>
+
+        <div class="visual-content">
+          <div class="visual-tag">
+            <i class="fa-solid fa-building-columns"></i> State Agricultural Authority
+          </div>
+          <h1>Agronomic Governance &amp; Field Verification 🏛️</h1>
+          <p>Authorized Agriculture Officers: Sign in to authenticate farmer profiles, review district pest outbreaks, endorse subsidy applications, and provide expert advisory guidance.</p>
+
+          <div class="visual-points">
+            <span><i class="fa-solid fa-check"></i> Verify farmer registrations &amp; land titles</span>
+            <span><i class="fa-solid fa-check"></i> Review &amp; endorse government subsidy schemes</span>
+            <span><i class="fa-solid fa-check"></i> Supervise localized disease diagnosis &amp; interventions</span>
+            <span><i class="fa-solid fa-check"></i> Direct replies to Community Farmer inquiries</span>
+          </div>
+        </div>
+
+        <p class="visual-quote">"Serving and protecting the noble hands that feed the nation."</p>
+      </div>
+
+      <!-- Right Form Panel -->
+      <div class="auth-form-panel">
+        <div class="role-badge"><i class="fa-solid fa-landmark"></i> Officer Portal</div>
+        <h2>Officer Login</h2>
+        <p class="sub">Authorized departmental login for verified agricultural officers</p>
+
+        <!-- Quick Demo Autofill Chip -->
+        <button type="button" class="demo-fill-chip" id="btnDemoOfficer" title="Click to fill test credentials">
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+          <span>Auto-fill Demo: <b>officer@agri.gov.in</b></span>
+        </button>
+
+        <div id="alertBox" class="alert"></div>
+
+        <form id="loginForm" novalidate>
+          <div class="input-group" id="group-email">
+            <label for="email">Official Email or Officer Badge ID</label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-id-badge"></i>
+              <input type="text" id="email" placeholder="officer@agri.gov.in / OFF1234" autocomplete="username" required>
+              <span class="error-msg">Please enter your departmental email or officer ID</span>
+            </div>
+          </div>
+
+          <div class="input-group" id="group-password">
+            <label for="password">Security Password</label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-lock"></i>
+              <input type="password" id="password" placeholder="Enter your password" autocomplete="current-password" required>
+              <i class="fa-solid fa-eye toggle-pass" id="togglePass" title="Toggle password visibility"></i>
+              <span class="error-msg">Password must be at least 6 characters</span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label class="remember">
+              <input type="checkbox" id="remember">
+              <span>Remember this workstation</span>
+            </label>
+            <a href="#" class="link" onclick="alert('Contact the nodal state administration cell to reset departmental credentials.')">Forgot Password?</a>
+          </div>
+
+          <button type="submit" class="btn-primary" id="btnLogin">
+            <i class="fa-solid fa-right-to-bracket"></i>
+            <span>Sign In to Officer Console</span>
+          </button>
+        </form>
+
+        <p class="auth-footer" style="margin-top:22px">
+          Officer credentials assigned by Departmental Administration.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/api.js?v=6"></script>
+  <script src="js/auth.js?v=4"></script>
+  <script src="js/tilt-effects.js"></script>
+  <script src="js/page-transitions.js"></script>
+  <script src="js/cookie-consent.js?v=1"></script>
+  <script>
+    initLogin("officer");
+    // Quick Demo Credentials Autofill
+    document.getElementById("btnDemoOfficer")?.addEventListener("click", function () {
+      const emailInput = document.getElementById("email");
+      const passInput = document.getElementById("password");
+      if (emailInput && passInput) {
+        emailInput.value = "officer@agri.gov.in";
+        passInput.value = "officer123";
+        emailInput.focus();
+      }
+    });
+  </script>
+  <!-- Floating WhatsApp Support Button -->
+  <a href="https://wa.me/919380448143?text=Hello%20Smart%20Agriculture%20Support%2C%20I%20need%20assistance."
+     class="whatsapp-float" onclick="window.open('https://wa.me/919380448143?text=' + encodeURIComponent('Hello Smart Agriculture Support, I need assistance.'), '_blank'); return false;"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Contact Smart Agriculture Support on WhatsApp"
+     title="Chat with Agri Support on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="whatsapp-float-text">Need Help? Chat with Us</span>
+  </a>
+</body>
+</html>
